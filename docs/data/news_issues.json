@@ -1,6 +1,62 @@
 {
-  "updated": "2026-11-28 13:28",
+  "updated": "2026-11-29 08:11",
   "issues": [
+    {
+      "id": "news-002",
+      "country": "방글라데시",
+      "category": "conflict",
+      "severity": "high",
+      "title": "New Govt, Old Fears: Bangladesh’s Hindus Face Continued Attacks, 1,445 Incidents In 10 Months",
+      "title_en": "New Govt, Old Fears: Bangladesh’s Hindus Face Continued Attacks, 1,445 Incidents In 10 Months",
+      "summary": "Idols were vandalised at the Arya Samiti Durga Temple in Tangail, Bangladesh, ahead of Durga Puja, highlighting ongoing violence and insecurity for the Hindu minority",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-11-28",
+      "source": "News18",
+      "source_url": "https://www.news18.com/world/new-govt-old-fears-bangladeshs-hindus-face-continued-attacks-1445-incidents-in-10-months-ws-l-10444234.html"
+    },
+    {
+      "id": "news-003",
+      "country": "방글라데시",
+      "category": "conflict",
+      "severity": "low",
+      "title": "Border Guard Bangladesh deploys 113 platoons across six districts amid heavy violence and unrest",
+      "title_en": "Border Guard Bangladesh deploys 113 platoons across six districts amid heavy violence and unrest",
+      "summary": "DHAKA, Nov 27: Border Guard Bangladesh (BGB) has deployed 113 platoons across six districts, as authorities continue to tighten security ahead of a series of planned demonstrations and a nationwide lockdown called by the activities-banned Awami League. The deployment covers...",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-11-27",
+      "source": "Daily Excelsior",
+      "source_url": "https://www.dailyexcelsior.com/border-guard-bangladesh-deploys-113-platoons-across-six-districts-amid-heavy-violence-and-unrest/"
+    },
+    {
+      "id": "news-004",
+      "country": "방글라데시",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "Pakistan A beat Bangladesh A by five wickets to storm into Asia Cup Rising Stars final",
+      "title_en": "Pakistan A beat Bangladesh A by five wickets to storm into Asia Cup Rising Stars final",
+      "summary": "Pakistan A defeated Bangladesh A by five wickets in the second semifinal of the ACC Men's Asia Cup Rising Stars 2026 to secure a place in the final, where",
+      "volunteer_impact": "기상 및 재난 상황에 따라 현장 활동과 이동 일정이 변경될 수 있습니다.",
+      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+      "published_at": "2026-11-27",
+      "source": "Times of India",
+      "source_url": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-a-beat-bangladesh-a-by-five-wickets-to-storm-into-asia-cup-rising-stars-final/articleshow/136230208.cms"
+    },
+    {
+      "id": "news-005",
+      "country": "베트남",
+      "category": "health",
+      "severity": "medium",
+      "title": "Parental intention to vaccinate children and adolescents against dengue fever in Vietnam: An analysis using the theory of planned behavior and selected health belief model constructs",
+      "title_en": "Parental intention to vaccinate children and adolescents against dengue fever in Vietnam: An analysis using the theory of planned behavior and selected health belief model constructs",
+      "summary": "Author summary Dengue fever remains a major public health concern in many tropical countries, including Vietnam, with frequent outbreaks that particularly affect children. Although dengue vaccines have recently become available, their effectiveness depends on parents’ intention to vaccinate their children. We explored parents’ intention to vaccinate their children against dengue fever and examined the factors associated with this decision in a real-world setting following vaccine approval. We surveyed over 1,200 parents in Ho Chi Minh City, Vietnam, and found that although many recognized the importance of dengue vaccination, only about two-thirds intended to vaccinate their children. Parents of children aged 7–11 years were less likely to intend to vaccinate than parents of preschool-aged children. In contrast, parents who perceived a higher mosquito density around their homes and those with more positive attitudes, stronger social influence, greater confidence in accessing vaccination services, better dengue prevention practices, or higher household income were more likely to intend to vaccinate. These findings might help policymakers and public health authorities develop strategies that address affordability, healthcare access, social support, and trusted health communication, particularly for parents of children aged 7–11 years and those in areas with high mosquito density.",
+      "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
+      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+      "published_at": "2026-11-23",
+      "source": "PLOS (Public Library of Science)",
+      "source_url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014896"
+    },
     {
       "id": "news-001",
       "country": "동티모르",

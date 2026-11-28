@@ -1,4 +1,19 @@
 {
-  "updated": "2026-11-28 13:28",
-  "issues": []
+  "updated": "2026-11-29 08:11",
+  "issues": [
+    {
+      "id": "newsdata-001",
+      "country": "케냐",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "Mudavadi urges Western Kenya to deliver landslide win for Ruto in 2027",
+      "title_en": "Mudavadi urges Western Kenya to deliver landslide win for Ruto in 2027",
+      "summary": "Prime Cabinet Secretary Musalia Mudavadi told Busia residents that President William Ruto will secure a 2027 victory so decisive opponents will not file court petitions.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-11-28",
+      "source": "Kenya Today",
+      "source_url": "https://kenya-today.com/report-mudavadi-urges-western-kenya-to-deliver-landslide-win-for-ruto-in-2027-34813/"
+    }
+  ]
 }
