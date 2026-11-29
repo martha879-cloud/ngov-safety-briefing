@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-29 08:11",
+  "updated": "2026-11-29 12:26",
   "issues": [
     {
       "id": "newsdata-001",
-      "country": "케냐",
+      "country": "베트남",
       "category": "natural_disaster",
       "severity": "low",
-      "title": "Mudavadi urges Western Kenya to deliver landslide win for Ruto in 2027",
-      "title_en": "Mudavadi urges Western Kenya to deliver landslide win for Ruto in 2027",
-      "summary": "Prime Cabinet Secretary Musalia Mudavadi told Busia residents that President William Ruto will secure a 2027 victory so decisive opponents will not file court petitions.",
+      "title": "War-era bomb exposed after landslide blocks key highway in central Vietnam",
+      "title_en": "War-era bomb exposed after landslide blocks key highway in central Vietnam",
+      "summary": "A wartime bomb was uncovered on Saturday after a landslide struck National Highway 15D in Quang Tri Province, central Vietnam, forcing workers to halt road clearance operations on a key route leading to the La Lay International Border Gate.",
       "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
       "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
       "published_at": "2026-11-28",
-      "source": "Kenya Today",
-      "source_url": "https://kenya-today.com/report-mudavadi-urges-western-kenya-to-deliver-landslide-win-for-ruto-in-2027-34813/"
+      "source": "Tuoi Tre News",
+      "source_url": "https://news.tuoitre.vn/war-era-bomb-exposed-after-landslide-blocks-key-highway-in-central-vietnam-103261128220350753.htm"
     }
   ]
 }

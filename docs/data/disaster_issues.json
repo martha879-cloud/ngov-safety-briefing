@@ -1,6 +1,38 @@
 {
-  "updated": "2026-11-29 08:11",
+  "updated": "2026-11-29 12:26",
   "issues": [
+    {
+      "id": "usgs-us6000ue8i",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.4 지진 발생 (170 km NW of Tobelo, Indonesia)",
+      "summary": "USGS 관측 기준 M5.4 규모의 지진이 발생했습니다 (170 km NW of Tobelo, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-11-29",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
+      "lat": 2.734,
+      "lng": 126.851,
+      "magnitude": 5.4
+    },
+    {
+      "id": "usgs-us6000ue8e",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (164 km NW of Tobelo, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (164 km NW of Tobelo, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-11-29",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e",
+      "lat": 2.8097,
+      "lng": 126.9891,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us6000ue77",
       "country": "인도네시아",
@@ -16,6 +48,22 @@
       "lat": 2.7907,
       "lng": 126.6526,
       "magnitude": 5.1
+    },
+    {
+      "id": "usgs-us6000ue76",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.0 지진 발생 (174 km NW of Tobelo, Indonesia)",
+      "summary": "USGS 관측 기준 M5.0 규모의 지진이 발생했습니다 (174 km NW of Tobelo, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-11-28",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue76",
+      "lat": 2.8818,
+      "lng": 126.934,
+      "magnitude": 5
     },
     {
       "id": "usgs-us6000ue72",
@@ -352,22 +400,6 @@
       "lat": -10.7957,
       "lng": -75.9635,
       "magnitude": 5
-    },
-    {
-      "id": "usgs-us6000ucpj",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (60 km WNW of Abepura, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (60 km WNW of Abepura, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-21",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucpj",
-      "lat": -2.442,
-      "lng": 140.1129,
-      "magnitude": 4.6
     }
   ]
 }
