@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-30 12:54",
+  "updated": "2026-12-01 08:11",
   "issues": [
+    {
+      "id": "usgs-us6000uej0",
+      "country": "과테말라",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.7 지진 발생 (26 km WSW of Tiquisate, Guatemala)",
+      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (26 km WSW of Tiquisate, Guatemala).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-11-30",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0",
+      "lat": 14.1818,
+      "lng": -91.5825,
+      "magnitude": 4.7
+    },
     {
       "id": "usgs-us6000uebr",
       "country": "인도네시아",
@@ -304,38 +320,6 @@
       "lat": -15.3841,
       "lng": -75.766,
       "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000ucwx",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (Kepulauan Babar, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (Kepulauan Babar, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-23",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucwx",
-      "lat": -7.035,
-      "lng": 129.4851,
-      "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000ucws",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.7 지진 발생 (109 km E of Bitung, Indonesia)",
-      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (109 km E of Bitung, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-23",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucws",
-      "lat": 1.3824,
-      "lng": 126.1133,
-      "magnitude": 4.7
     }
   ]
 }

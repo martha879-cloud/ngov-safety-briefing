@@ -1,47 +1,33 @@
 {
-  "updated": "2026-11-30 12:53",
+  "updated": "2026-12-01 08:11",
   "issues": [
     {
-      "id": "news-001",
-      "country": "요르단",
-      "category": "conflict",
-      "severity": "high",
-      "title": "Jordan court upholds death sentences for three men over deadly church attack",
-      "title_en": "Jordan court upholds death sentences for three men over deadly church attack",
-      "summary": "Ten people were killed when gunmen opened fire during a funeral at the Saint George's Orthodox Church",
-      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
-      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
-      "published_at": "2026-11-29",
-      "source": "The National",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/11/29/jordan-court-upholds-death-sentences-for-three-men-over-deadly-church-attack/"
-    },
-    {
       "id": "news-002",
-      "country": "요르단",
+      "country": "캄보디아",
       "category": "conflict",
-      "severity": "high",
-      "title": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-      "title_en": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-      "summary": "CAIRO, Nov 29 - Jordan's Court of Cassation upheld on Sunday death sentences for the perpetrators of a church attack that killed 9 people in October, the Jordanian state news agency reported. Read more at straitstimes.com.",
-      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
-      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
-      "published_at": "2026-11-29",
-      "source": "The Straits Times",
-      "source_url": "https://www.straitstimes.com/world/middle-east/jordans-court-of-cassation-upholds-death-sentences-for-perpetrators-of-deadly-church-attack"
+      "severity": "low",
+      "title": "Cambodia • Phnom Penh’s new military doctrine draws on lessons from 2025 Thai border conflict",
+      "title_en": "Cambodia • Phnom Penh’s new military doctrine draws on lessons from 2025 Thai border conflict",
+      "summary": "Cambodian officers are working on a new document outlining the role of Cambodia’s armed forces in a politically sensitive context. Intelligence Online has seen the draft document, which incorporates",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-11-25",
+      "source": "Intelligence Online",
+      "source_url": "https://www.intelligenceonline.com/asia-pacific/2026/11/25/phnom-penh-s-new-military-doctrine-draws-on-lessons-from--2025-thai-border-conflict,110936990-art"
     },
     {
-      "id": "news-003",
-      "country": "요르단",
-      "category": "conflict",
-      "severity": "high",
-      "title": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-      "title_en": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-      "summary": "CAIRO, Nov 29 (Reuters) - Jordan's Court of Cassation upheld on Sunday death sentences for the perpetrators of a church attack that killed 9 people in October, the Jordanian state news agency reported.Jordan sentenced three men to death earlier this month for the church attack. Gunmen opened fire during a funeral at a Greek Orthodox church in the village of Hamoud on ​October 23, killing nine people and wounding 34 in a rare attack on the country's Christian minority.",
-      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
-      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
-      "published_at": "2026-11-29",
-      "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/11/jordans-court-cassation-upholds-death-sentences-perpetrators-deadly-church-attack"
+      "id": "news-001",
+      "country": "베트남",
+      "category": "health",
+      "severity": "medium",
+      "title": "Parental intention to vaccinate children and adolescents against dengue fever in Vietnam: An analysis using the theory of planned behavior and selected health belief model constructs",
+      "title_en": "Parental intention to vaccinate children and adolescents against dengue fever in Vietnam: An analysis using the theory of planned behavior and selected health belief model constructs",
+      "summary": "Author summary Dengue fever remains a major public health concern in many tropical countries, including Vietnam, with frequent outbreaks that particularly affect children. Although dengue vaccines have recently become available, their effectiveness depends on parents’ intention to vaccinate their children. We explored parents’ intention to vaccinate their children against dengue fever and examined the factors associated with this decision in a real-world setting following vaccine approval. We surveyed over 1,200 parents in Ho Chi Minh City, Vietnam, and found that although many recognized the importance of dengue vaccination, only about two-thirds intended to vaccinate their children. Parents of children aged 7–11 years were less likely to intend to vaccinate than parents of preschool-aged children. In contrast, parents who perceived a higher mosquito density around their homes and those with more positive attitudes, stronger social influence, greater confidence in accessing vaccination services, better dengue prevention practices, or higher household income were more likely to intend to vaccinate. These findings might help policymakers and public health authorities develop strategies that address affordability, healthcare access, social support, and trusted health communication, particularly for parents of children aged 7–11 years and those in areas with high mosquito density.",
+      "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
+      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+      "published_at": "2026-11-23",
+      "source": "PLOS (Public Library of Science)",
+      "source_url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014896"
     }
   ]
 }
