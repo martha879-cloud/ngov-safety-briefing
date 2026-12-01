@@ -1,4 +1,47 @@
 {
-  "updated": "2026-12-01 20:26",
-  "issues": []
+  "updated": "2026-12-02 08:11",
+  "issues": [
+    {
+      "id": "newsdata-001",
+      "country": "우간다",
+      "category": "transport",
+      "severity": "low",
+      "title": "KlasJet Secures Boeing 737-800 Contract with Uganda Airlines",
+      "title_en": "KlasJet Secures Boeing 737-800 Contract with Uganda Airlines",
+      "summary": "KlasJet has signed an agreement with Uganda Airlines to provide a Boeing 737-800 aircraft to support the national carrier’s international operations across Africa. The agreement took effect on 15 November 2026 and runs until 8 March 2027. Under the agreement, KlasJet will deploy a Boeing 737-800 configured with 12 business-class and 162 economy-class seats, providing […] The post KlasJet Secures Boeing 737-800 Contract with Uganda Airlines appeared first on Watchdog Uganda.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-01",
+      "source": "Watchdog Uganda",
+      "source_url": "https://www.watchdoguganda.com/news/20261201/202046/klasjet-secures-boeing-737-800-contract-with-uganda-airlines.html"
+    },
+    {
+      "id": "newsdata-002",
+      "country": "이집트",
+      "category": "health",
+      "severity": "low",
+      "title": "Egypt dispatches medical mission to Sudan to combat malaria",
+      "title_en": "Egypt dispatches medical mission to Sudan to combat malaria",
+      "summary": "The Ministry of Health and Population has dispatched a mission from its Preventive Medicine and Public Health Sector to Sudan through the Qustul border crossing to provide technical, scientific and field support in combating malaria. The move comes in line with directives from the political leadership and under a cooperation protocol between the two countries … The post Egypt dispatches medical mission to Sudan to combat malaria appeared first on Egypt Independent.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-01",
+      "source": "Egyptindependent",
+      "source_url": "https://www.egyptindependent.com/egypt-dispatches-medical-mission-to-sudan-to-combat-malaria/"
+    },
+    {
+      "id": "newsdata-003",
+      "country": "탄자니아",
+      "category": "transport",
+      "severity": "low",
+      "title": "Prof Mbarawa moves to bolster Tanzania’s role in global maritime transport",
+      "title_en": "Prof Mbarawa moves to bolster Tanzania’s role in global maritime transport",
+      "summary": "DAR ES SALAAM: TRANSPORT Minister Prof Makame Mbarawa is in the United Kingdom on a three-day working visit aimed at strengthening Tanzania’s position in global maritime transport, attracting investment and expanding international cooperation in the transport sector. The visit is also intended to promote Tanzania as a strategic transport and trade hub for East, Central … The post Prof Mbarawa moves to bolster Tanzania’s role in global maritime transport appeared first on Daily News.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-01",
+      "source": "Daily News Tanzania",
+      "source_url": "https://dailynews.co.tz/prof-mbarawa-moves-to-bolster-tanzanias-role-in-global-maritime-transport/"
+    }
+  ]
 }

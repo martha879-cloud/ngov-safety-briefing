@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-01 20:26",
+  "updated": "2026-12-02 08:11",
   "issues": [
+    {
+      "id": "usgs-us6000uetj",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.8 지진 발생 (179 km WSW of Gorontalo, Indonesia)",
+      "summary": "USGS 관측 기준 M4.8 규모의 지진이 발생했습니다 (179 km WSW of Gorontalo, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-01",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj",
+      "lat": 0.1998,
+      "lng": 121.4886,
+      "magnitude": 4.8
+    },
     {
       "id": "usgs-us6000uej0",
       "country": "과테말라",
@@ -304,22 +320,6 @@
       "lat": 10.9039,
       "lng": 122.4796,
       "magnitude": 4.7
-    },
-    {
-      "id": "usgs-us6000udcc",
-      "country": "페루",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (64 km W of San Juan, Peru)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (64 km W of San Juan, Peru).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-24",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udcc",
-      "lat": -15.3841,
-      "lng": -75.766,
-      "magnitude": 4.5
     }
   ]
 }
