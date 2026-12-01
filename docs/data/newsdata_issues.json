@@ -1,33 +1,4 @@
 {
-  "updated": "2026-12-01 08:11",
-  "issues": [
-    {
-      "id": "newsdata-001",
-      "country": "우간다",
-      "category": "security",
-      "severity": "low",
-      "title": "Uganda truckers call off Nimule-Juba Highway strike after South Sudan vows compensation, security reforms",
-      "title_en": "Uganda truckers call off Nimule-Juba Highway strike after South Sudan vows compensation, security reforms",
-      "summary": "“Regarding the truck drivers killed along the Juba-Nimule Highway by bandits, he pledged the management’s commitment to allocate some funds to support the deceased families,” a joint communiqué issued after the meeting reads in part",
-      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
-      "published_at": "2026-11-30",
-      "source": "Monitor",
-      "source_url": "https://www.monitor.co.ug/uganda/news/national/uganda-truckers-call-off-nimule-juba-highway-strike-after-south-sudan-vows-compensation-security-reforms-5689466"
-    },
-    {
-      "id": "newsdata-002",
-      "country": "도미니카공화국",
-      "category": "health",
-      "severity": "low",
-      "title": "The Dominican Republic has recorded 415 more cases of dengue than last year.",
-      "title_en": "The Dominican Republic has recorded 415 more cases of dengue than last year.",
-      "summary": "The Ministry of Public Health’s latest epidemiological bulletin reported a 146% increase in confirmed dengue cases in the country through November 14th. By the end of epidemiological week 45 of 2026, the […]",
-      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
-      "published_at": "2026-11-29",
-      "source": "Dominican Today",
-      "source_url": "https://dominicantoday.com/the-dominican-republic-has-recorded-415-more-cases-of-dengue-than-last-year/"
-    }
-  ]
+  "updated": "2026-12-01 20:26",
+  "issues": []
 }
