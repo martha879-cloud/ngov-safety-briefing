@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03 02:58",
+  "updated": "2026-12-03 08:11",
   "issues": [
+    {
+      "id": "usgs-us6000uf62",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.4 지진 발생 (192 km NW of Tobelo, Indonesia)",
+      "summary": "USGS 관측 기준 M5.4 규모의 지진이 발생했습니다 (192 km NW of Tobelo, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-02",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62",
+      "lat": 2.9808,
+      "lng": 126.8108,
+      "magnitude": 5.4
+    },
     {
       "id": "usgs-us6000uf3p",
       "country": "인도네시아",
