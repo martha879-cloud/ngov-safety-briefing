@@ -5790,5 +5790,37 @@
     "source_url": "https://dailynews.co.tz/prof-mbarawa-moves-to-bolster-tanzanias-role-in-global-maritime-transport/",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-02"
+  },
+  {
+    "id": "newsdata-002",
+    "country": "페루",
+    "category": "transport",
+    "severity": "low",
+    "title": "Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested",
+    "title_en": "Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested",
+    "summary": "On Nov. 27, Peruvian authorities announced the seizure of 677 live wild animals — including tarantulas, centipedes, scorpions and lizards — hidden inside two suitcases at Lima’s Jorge Chávez International Airport. The animals were wrapped in damp paper towels and packed in ziplock bags and plastic containers. The shipments were en route to China, and […]",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-02",
+    "source": "Conservation News",
+    "source_url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-03"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "도미니카공화국",
+    "category": "natural_disaster",
+    "severity": "medium",
+    "title": "Two consecutive earthquakes shake eastern Dominican Republic",
+    "title_en": "Two consecutive earthquakes shake eastern Dominican Republic",
+    "summary": "Two earthquakes measuring above magnitude 4 were recorded Tuesday afternoon in the eastern Dominican Republic, with preliminary reports indicating that the tremors were felt lightly in several areas. According to the National […]",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-01",
+    "source": "Dominican Today",
+    "source_url": "https://dominicantoday.com/two-consecutive-earthquakes-shake-eastern-dominican-republic/",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-03"
   }
 ]

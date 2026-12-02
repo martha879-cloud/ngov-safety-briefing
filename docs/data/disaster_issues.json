@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-02 08:11",
+  "updated": "2026-12-03 02:58",
   "issues": [
+    {
+      "id": "usgs-us6000uf3p",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.2 지진 발생 (171 km NW of Tobelo, Indonesia)",
+      "summary": "USGS 관측 기준 M5.2 규모의 지진이 발생했습니다 (171 km NW of Tobelo, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-02",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p",
+      "lat": 2.9102,
+      "lng": 127.0155,
+      "magnitude": 5.2
+    },
+    {
+      "id": "usgs-us6000uf1n",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.0 지진 발생 (21 km W of Pariaman, Indonesia)",
+      "summary": "USGS 관측 기준 M5.0 규모의 지진이 발생했습니다 (21 km W of Pariaman, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-02",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n",
+      "lat": -0.6007,
+      "lng": 99.9295,
+      "magnitude": 5
+    },
+    {
+      "id": "usgs-us6000uf0z",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (82 km NW of Ternate, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (82 km NW of Ternate, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-02",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0z",
+      "lat": 1.2493,
+      "lng": 126.7949,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us6000uetj",
       "country": "인도네시아",
@@ -288,38 +336,6 @@
       "lat": -10.773,
       "lng": 117.1007,
       "magnitude": 4.8
-    },
-    {
-      "id": "usgs-us6000udf2",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.0 지진 발생 (67 km NNE of Luwuk, Indonesia)",
-      "summary": "USGS 관측 기준 M5.0 규모의 지진이 발생했습니다 (67 km NNE of Luwuk, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-25",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udf2",
-      "lat": -0.3849,
-      "lng": 123.0018,
-      "magnitude": 5
-    },
-    {
-      "id": "usgs-us6000udck",
-      "country": "필리핀",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.7 지진 발생 (2 km NNW of Cabatuan, Philippines)",
-      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (2 km NNW of Cabatuan, Philippines).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-24",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udck",
-      "lat": 10.9039,
-      "lng": 122.4796,
-      "magnitude": 4.7
     }
   ]
 }
