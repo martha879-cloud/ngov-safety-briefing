@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03 08:11",
+  "updated": "2026-12-04 06:57",
   "issues": [
+    {
+      "id": "usgs-us6000ufaj",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.3 지진 발생 (64 km NNW of Ende, Indonesia)",
+      "summary": "USGS 관측 기준 M5.3 규모의 지진이 발생했습니다 (64 km NNW of Ende, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-03",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj",
+      "lat": -8.3127,
+      "lng": 121.4202,
+      "magnitude": 5.3
+    },
     {
       "id": "usgs-us6000uf62",
       "country": "인도네시아",
@@ -278,15 +294,15 @@
       "country": "라오스",
       "category": "natural_disaster",
       "severity": "medium",
-      "title": "M5.1 지진 발생 (73 km NNW of Phôngsali, Laos)",
-      "summary": "USGS 관측 기준 M5.1 규모의 지진이 발생했습니다 (73 km NNW of Phôngsali, Laos).",
+      "title": "M5.1 지진 발생 (75 km NNW of Phôngsali, Laos)",
+      "summary": "USGS 관측 기준 M5.1 규모의 지진이 발생했습니다 (75 km NNW of Phôngsali, Laos).",
       "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
       "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
       "published_at": "2026-11-28",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b",
-      "lat": 22.2546,
-      "lng": 101.7463,
+      "lat": 22.2597,
+      "lng": 101.707,
       "magnitude": 5.1
     },
     {
@@ -304,54 +320,6 @@
       "lat": 2.0437,
       "lng": 126.6462,
       "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us6000udqa",
-      "country": "필리핀",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (95 km SSE of Sarangani, Philippines)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (95 km SSE of Sarangani, Philippines).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-26",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udqa",
-      "lat": 4.6618,
-      "lng": 125.9086,
-      "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000udm8",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.5 지진 발생 (204 km S of Taliwang, Indonesia)",
-      "summary": "USGS 관측 기준 M5.5 규모의 지진이 발생했습니다 (204 km S of Taliwang, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-26",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udm8",
-      "lat": -10.5618,
-      "lng": 117.1955,
-      "magnitude": 5.5
-    },
-    {
-      "id": "usgs-us6000udm5",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.8 지진 발생 (225 km S of Taliwang, Indonesia)",
-      "summary": "USGS 관측 기준 M4.8 규모의 지진이 발생했습니다 (225 km S of Taliwang, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-26",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udm5",
-      "lat": -10.773,
-      "lng": 117.1007,
-      "magnitude": 4.8
     }
   ]
 }

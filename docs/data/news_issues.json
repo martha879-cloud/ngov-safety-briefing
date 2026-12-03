@@ -1,4 +1,33 @@
 {
-  "updated": "2026-12-03 08:11",
-  "issues": []
+  "updated": "2026-12-04 06:57",
+  "issues": [
+    {
+      "id": "news-001",
+      "country": "요르단",
+      "category": "conflict",
+      "severity": "low",
+      "title": "Jordan Rodgers defending brother Aaron Rodgers on ESPN raises conflict-of-interest concerns",
+      "title_en": "Jordan Rodgers defending brother Aaron Rodgers on ESPN raises conflict-of-interest concerns",
+      "summary": "Jordan Rodgers defended brother Aaron Rodgers on ESPN's Get Up, pushing back on the narrative that Aaron wanted to just spread guys out and throw it all around.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-02",
+      "source": "Fox News",
+      "source_url": "https://www.foxnews.com/outkick-sports/jordan-rodgers-defending-brother-aaron-rodgers-espn-raises-conflict-interest-concerns"
+    },
+    {
+      "id": "news-002",
+      "country": "요르단",
+      "category": "conflict",
+      "severity": "high",
+      "title": "Ross Desmond gets embarrassed by Simon Jordan for Rodgers attack at Celtic AGM",
+      "title_en": "Ross Desmond gets embarrassed by Simon Jordan for Rodgers attack at Celtic AGM",
+      "summary": "As the former owner of Crystal Palace, Simon Jordan would have been a part of his fair share of AGMs during his days in the boardroom. Therefore, the owner-turned pundit would have a fair understanding of the reasons behind Celtic’s AGM on Tuesday.",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-12-02",
+      "source": "Yardbarker",
+      "source_url": "https://www.yardbarker.com/soccer/articles/ross_desmond_gets_embarrassed_by_simon_jordan_for_rodgers_attack_at_celtic_agm/s1_17884_44651686"
+    }
+  ]
 }
