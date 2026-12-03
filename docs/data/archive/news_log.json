@@ -5854,5 +5854,21 @@
     "source_url": "https://www.yardbarker.com/soccer/articles/ross_desmond_gets_embarrassed_by_simon_jordan_for_rodgers_attack_at_celtic_agm/s1_17884_44651686",
     "feed": "GNews",
     "first_seen_date": "2026-12-04"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "요르단",
+    "category": "transport",
+    "severity": "low",
+    "title": "Jordanian businessman caught with €127,000 in cash at Rome Airport",
+    "title_en": "Jordanian businessman caught with €127,000 in cash at Rome Airport",
+    "summary": "Italian authorities have detained a Jordanian passenger at Fiumicino Airport in Rome after finding him in possession of approximately €127,000 in cash hidden in his luggage before his departure to Jordan. Authorities subsequently seized €117,000 of the amount for failure to declare it as required...",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-03",
+    "source": "Ammon News",
+    "source_url": "https://en.ammonnews.net/article/97800",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-04"
   }
 ]
