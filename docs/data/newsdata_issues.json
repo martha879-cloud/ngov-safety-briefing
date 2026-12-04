@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04 08:11",
+  "updated": "2026-12-04 20:24",
   "issues": [
     {
       "id": "newsdata-001",
-      "country": "요르단",
-      "category": "transport",
+      "country": "도미니카공화국",
+      "category": "security",
       "severity": "low",
-      "title": "Jordanian businessman caught with €127,000 in cash at Rome Airport",
-      "title_en": "Jordanian businessman caught with €127,000 in cash at Rome Airport",
-      "summary": "Italian authorities have detained a Jordanian passenger at Fiumicino Airport in Rome after finding him in possession of approximately €127,000 in cash hidden in his luggage before his departure to Jordan. Authorities subsequently seized €117,000 of the amount for failure to declare it as required...",
+      "title": "Dominican Republic assumes pro tempore presidency of Latin American security committee",
+      "title_en": "Dominican Republic assumes pro tempore presidency of Latin American security committee",
+      "summary": "The Dominican Republic has assumed the pro tempore presidency of the Latin American Committee for Internal Security (CLASI), taking over from Bolivia during the regional mechanism’s fifth ministerial summit in Brussels. Interior […]",
       "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
       "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
       "published_at": "2026-12-03",
-      "source": "Ammon News",
-      "source_url": "https://en.ammonnews.net/article/97800"
+      "source": "Dominican Today",
+      "source_url": "https://dominicantoday.com/dominican-republic-assumes-pro-tempore-presidency-of-latin-american-security-committee/"
     }
   ]
 }

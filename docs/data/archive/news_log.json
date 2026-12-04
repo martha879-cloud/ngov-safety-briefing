@@ -5870,5 +5870,21 @@
     "source_url": "https://en.ammonnews.net/article/97800",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-04"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "도미니카공화국",
+    "category": "security",
+    "severity": "low",
+    "title": "Dominican Republic assumes pro tempore presidency of Latin American security committee",
+    "title_en": "Dominican Republic assumes pro tempore presidency of Latin American security committee",
+    "summary": "The Dominican Republic has assumed the pro tempore presidency of the Latin American Committee for Internal Security (CLASI), taking over from Bolivia during the regional mechanism’s fifth ministerial summit in Brussels. Interior […]",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-03",
+    "source": "Dominican Today",
+    "source_url": "https://dominicantoday.com/dominican-republic-assumes-pro-tempore-presidency-of-latin-american-security-committee/",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-04"
   }
 ]
