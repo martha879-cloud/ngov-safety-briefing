@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-04 20:24",
+  "updated": "2026-12-05 08:11",
   "issues": [
+    {
+      "id": "말라위-2026-12-04-2",
+      "country": "말라위",
+      "category": "security",
+      "severity": "low",
+      "title": "연말연시 강도·절도 등 범죄 피해 예방 안내",
+      "summary": "외교부 해외안전여행 안전공지에 등록된 최근 안전 관련 정보입니다.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "외교부 안전공지와 현지 상황을 지속적으로 확인하세요.",
+      "published_at": "2026-12-04",
+      "source": "외교부 해외안전공지",
+      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/16/detail2?ntnCd=55"
+    },
     {
       "id": "케냐-2026-09-21-1",
       "country": "케냐",
