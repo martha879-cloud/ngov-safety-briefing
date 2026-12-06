@@ -5966,5 +5966,37 @@
     "source_url": "https://scrummage.co.ke/2026/12/05/kabras-down-nondies-in-final-kenya-cup/",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-06"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "이집트",
+    "category": "transport",
+    "severity": "low",
+    "title": "Egypt's transport disasters expose deeper political dysfunctions",
+    "title_en": "Egypt's transport disasters expose deeper political dysfunctions",
+    "summary": "Opinion: Two recent transport disasters expose how Sisi's consolidation of power has weakened Egypt's public institutions and undermined its capacity to govern",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-06",
+    "source": "The New Arab",
+    "source_url": "https://www.newarab.com/opinion/egypts-transport-disasters-expose-deeper-political-dysfunctions",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-07"
+  },
+  {
+    "id": "newsdata-002",
+    "country": "탄자니아",
+    "category": "transport",
+    "severity": "low",
+    "title": "EU Ban on 34 Tanzania Airlines Remains in Place as Country Implements Aviation Safety Reforms",
+    "title_en": "EU Ban on 34 Tanzania Airlines Remains in Place as Country Implements Aviation Safety Reforms",
+    "summary": "All 34 Tanzanian air operators named on the EU Air Safety List remain banned from operating within the European Union over national aviation safety oversight deficiencies. Tanzania is implementing corrective measures with EUR 2 million in EU support to improve aviation safety and meet the requirements for lifting the ban.",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-06",
+    "source": "Tanzaniainvest",
+    "source_url": "https://www.tanzaniainvest.com/transport/airlines-eu-ban-safety-reforms-2026",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-07"
   }
 ]

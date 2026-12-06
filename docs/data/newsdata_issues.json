@@ -1,19 +1,33 @@
 {
-  "updated": "2026-12-06 12:40",
+  "updated": "2026-12-07 08:11",
   "issues": [
     {
       "id": "newsdata-001",
-      "country": "케냐",
-      "category": "conflict",
+      "country": "이집트",
+      "category": "transport",
       "severity": "low",
-      "title": "Kabras down Nondies in final Kenya Cup clash of 2026",
-      "title_en": "Kabras down Nondies in final Kenya Cup clash of 2026",
-      "summary": "Defending champions Kabras Sugar closed out the 2026 calendar year in emphatic fashion on Saturday afternoon, braving a heavy downpour in the first half at the Kakamega ASK Showground to overpower Nondescripts 39–8 in a Matchday 3 Kenya Cup encounter. Visitors Nondescripts drew first blood early in the contest, slotting a penalty to take a […]",
+      "title": "Egypt's transport disasters expose deeper political dysfunctions",
+      "title_en": "Egypt's transport disasters expose deeper political dysfunctions",
+      "summary": "Opinion: Two recent transport disasters expose how Sisi's consolidation of power has weakened Egypt's public institutions and undermined its capacity to govern",
       "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
       "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
-      "published_at": "2026-12-05",
-      "source": "Scrummage",
-      "source_url": "https://scrummage.co.ke/2026/12/05/kabras-down-nondies-in-final-kenya-cup/"
+      "published_at": "2026-12-06",
+      "source": "The New Arab",
+      "source_url": "https://www.newarab.com/opinion/egypts-transport-disasters-expose-deeper-political-dysfunctions"
+    },
+    {
+      "id": "newsdata-002",
+      "country": "탄자니아",
+      "category": "transport",
+      "severity": "low",
+      "title": "EU Ban on 34 Tanzania Airlines Remains in Place as Country Implements Aviation Safety Reforms",
+      "title_en": "EU Ban on 34 Tanzania Airlines Remains in Place as Country Implements Aviation Safety Reforms",
+      "summary": "All 34 Tanzanian air operators named on the EU Air Safety List remain banned from operating within the European Union over national aviation safety oversight deficiencies. Tanzania is implementing corrective measures with EUR 2 million in EU support to improve aviation safety and meet the requirements for lifting the ban.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-06",
+      "source": "Tanzaniainvest",
+      "source_url": "https://www.tanzaniainvest.com/transport/airlines-eu-ban-safety-reforms-2026"
     }
   ]
 }

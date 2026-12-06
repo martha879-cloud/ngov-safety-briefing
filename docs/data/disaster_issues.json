@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-06 12:40",
+  "updated": "2026-12-07 08:11",
   "issues": [
+    {
+      "id": "usgs-us6000ug4r",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.3 지진 발생 (71 km NW of Baa, Indonesia)",
+      "summary": "USGS 관측 기준 M5.3 규모의 지진이 발생했습니다 (71 km NW of Baa, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-06",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
+      "lat": -10.248,
+      "lng": 122.6067,
+      "magnitude": 5.3
+    },
+    {
+      "id": "usgs-us6000ug1q",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.6 지진 발생 (108 km NNE of Bangkalan, Indonesia)",
+      "summary": "USGS 관측 기준 M5.6 규모의 지진이 발생했습니다 (108 km NNE of Bangkalan, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-06",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
+      "lat": -6.1264,
+      "lng": 113.084,
+      "magnitude": 5.6
+    },
+    {
+      "id": "usgs-us6000ug08",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (92 km SW of Modisi, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (92 km SW of Modisi, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-05",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08",
+      "lat": -0.0184,
+      "lng": 123.7545,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us6000ug04",
       "country": "페루",
@@ -160,38 +208,6 @@
       "lat": 14.1818,
       "lng": -91.5825,
       "magnitude": 4.7
-    },
-    {
-      "id": "usgs-us6000uebr",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (70 km WSW of Modisi, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (70 km WSW of Modisi, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-29",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uebr",
-      "lat": 0.1226,
-      "lng": 123.8897,
-      "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000ue9f",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.9 지진 발생 (182 km NW of Tobelo, Indonesia)",
-      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (182 km NW of Tobelo, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-29",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f",
-      "lat": 2.8131,
-      "lng": 126.7744,
-      "magnitude": 4.9
     }
   ]
 }
