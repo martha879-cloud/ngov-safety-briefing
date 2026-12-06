@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-06 08:11",
-  "issues": []
+  "updated": "2026-12-06 12:40",
+  "issues": [
+    {
+      "id": "newsdata-001",
+      "country": "케냐",
+      "category": "conflict",
+      "severity": "low",
+      "title": "Kabras down Nondies in final Kenya Cup clash of 2026",
+      "title_en": "Kabras down Nondies in final Kenya Cup clash of 2026",
+      "summary": "Defending champions Kabras Sugar closed out the 2026 calendar year in emphatic fashion on Saturday afternoon, braving a heavy downpour in the first half at the Kakamega ASK Showground to overpower Nondescripts 39–8 in a Matchday 3 Kenya Cup encounter. Visitors Nondescripts drew first blood early in the contest, slotting a penalty to take a […]",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-05",
+      "source": "Scrummage",
+      "source_url": "https://scrummage.co.ke/2026/12/05/kabras-down-nondies-in-final-kenya-cup/"
+    }
+  ]
 }

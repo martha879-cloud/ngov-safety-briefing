@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06 08:11",
+  "updated": "2026-12-06 12:40",
   "issues": [
+    {
+      "id": "usgs-us6000ug04",
+      "country": "페루",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.7 지진 발생 (88 km NW of Campo Verde, Peru)",
+      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (88 km NW of Campo Verde, Peru).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-05",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
+      "lat": -8.0127,
+      "lng": -75.459,
+      "magnitude": 4.7
+    },
     {
       "id": "usgs-us6000ufx6",
       "country": "필리핀",
@@ -16,6 +32,22 @@
       "lat": 3.4155,
       "lng": 126.2691,
       "magnitude": 4.8
+    },
+    {
+      "id": "usgs-us6000ufsb",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (28 km S of Pandeglang, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (28 km S of Pandeglang, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-04",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb",
+      "lat": -6.5642,
+      "lng": 106.0604,
+      "magnitude": 4.5
     },
     {
       "id": "usgs-us6000ufaj",
@@ -160,38 +192,6 @@
       "lat": 2.8131,
       "lng": 126.7744,
       "magnitude": 4.9
-    },
-    {
-      "id": "usgs-us6000ue8i",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.4 지진 발생 (170 km NW of Tobelo, Indonesia)",
-      "summary": "USGS 관측 기준 M5.4 규모의 지진이 발생했습니다 (170 km NW of Tobelo, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-29",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i",
-      "lat": 2.734,
-      "lng": 126.851,
-      "magnitude": 5.4
-    },
-    {
-      "id": "usgs-us6000ue8e",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (164 km NW of Tobelo, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (164 km NW of Tobelo, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-29",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8e",
-      "lat": 2.8097,
-      "lng": 126.9891,
-      "magnitude": 4.5
     }
   ]
 }
