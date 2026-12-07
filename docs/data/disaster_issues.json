@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-07 12:58",
+  "updated": "2026-12-08 08:11",
   "issues": [
+    {
+      "id": "usgs-us6000ug9i",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (2 km ESE of Tarragona, Philippines)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (2 km ESE of Tarragona, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-07",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
+      "lat": 7.0431,
+      "lng": 126.4695,
+      "magnitude": 4.6
+    },
+    {
+      "id": "usgs-us6000ug8f",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (71 km S of Gorontalo, Indonesia)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (71 km S of Gorontalo, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-07",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
+      "lat": -0.1038,
+      "lng": 123.1042,
+      "magnitude": 4.6
+    },
     {
       "id": "usgs-us6000ug75",
       "country": "과테말라",
@@ -224,22 +256,6 @@
       "lat": 0.1998,
       "lng": 121.4886,
       "magnitude": 4.8
-    },
-    {
-      "id": "usgs-us6000uej0",
-      "country": "과테말라",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.7 지진 발생 (26 km WSW of Tiquisate, Guatemala)",
-      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (26 km WSW of Tiquisate, Guatemala).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-11-30",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0",
-      "lat": 14.1818,
-      "lng": -91.5825,
-      "magnitude": 4.7
     }
   ]
 }

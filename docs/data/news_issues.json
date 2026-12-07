@@ -1,4 +1,61 @@
 {
-  "updated": "2026-12-07 12:58",
-  "issues": []
+  "updated": "2026-12-08 08:11",
+  "issues": [
+    {
+      "id": "news-001",
+      "country": "인도네시아",
+      "category": "conflict",
+      "severity": "high",
+      "title": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
+      "title_en": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
+      "summary": "Violence exploded in Papua and elsewhere in the country following a deadly attack last week in Kendari on Sulawesi island on a university residence for students",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-12-07",
+      "source": "The New Indian Express",
+      "source_url": "https://www.newindianexpress.com/world/2026/Dec/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities"
+    },
+    {
+      "id": "news-002",
+      "country": "인도네시아",
+      "category": "conflict",
+      "severity": "high",
+      "title": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
+      "title_en": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
+      "summary": "More than 11,000 people have been displaced by the unrest, which erupted after a deadly attack on a university residence for Papuan students in Sulawesi.",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-12-07",
+      "source": "CNA",
+      "source_url": "https://www.channelnewsasia.com/asia/indonesia-evacuating-hundreds-riots-papua-6609531"
+    },
+    {
+      "id": "news-003",
+      "country": "모로코",
+      "category": "conflict",
+      "severity": "medium",
+      "title": "Senegal lodge official protest over CAF awards after Morocco dominate",
+      "title_en": "Senegal lodge official protest over CAF awards after Morocco dominate",
+      "summary": "The Senegalese Football Federation announced on Friday that it had lodged an official protest with Confederation of African Football (CAF) president Patrice Motsepe over what it described as \"serious failings\" at the 2026 African awards ceremony, held in the Nigerian city of Lagos last Wednesday.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+      "published_at": "2026-12-04",
+      "source": "Yardbarker",
+      "source_url": "https://www.yardbarker.com/soccer/articles/senegal_lodge_official_protest_over_caf_awards_after_morocco_dominate/s1_17790_44664479"
+    },
+    {
+      "id": "news-004",
+      "country": "모로코",
+      "category": "conflict",
+      "severity": "medium",
+      "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
+      "title_en": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
+      "summary": "Officials from Senegal’s football federation have filed a formal protest about Morocco sweeping the board at the continent’s annual awards ceremony",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+      "published_at": "2026-12-04",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon"
+    }
+  ]
 }
