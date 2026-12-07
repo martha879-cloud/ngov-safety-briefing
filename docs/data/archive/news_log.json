@@ -5998,5 +5998,21 @@
     "source_url": "https://www.tanzaniainvest.com/transport/airlines-eu-ban-safety-reforms-2026",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-07"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "도미니카공화국",
+    "category": "health",
+    "severity": "high",
+    "title": "Public Health confirms first cholera positive person and first dengue death in the Dominican Republic",
+    "title_en": "Public Health confirms first cholera positive person and first dengue death in the Dominican Republic",
+    "summary": "In Epidemiological Bulletin No. 46, the Ministry of Public Health reported the first dengue-related death of 2026. The victim had been infected with the virus transmitted by the Aedes aegypti mosquito. The […]",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 협력기관 및 담당자와 즉시 상황을 공유하고 활동 지속 여부를 검토하세요.",
+    "published_at": "2026-12-06",
+    "source": "Dominican Today",
+    "source_url": "https://dominicantoday.com/public-health-confirms-first-cholera-positive-person-and-first-dengue-death-in-the-dominican-republic/",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-07"
   }
 ]
