@@ -6078,5 +6078,21 @@
     "source_url": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
     "feed": "GNews",
     "first_seen_date": "2026-12-08"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "르완다",
+    "category": "transport",
+    "severity": "low",
+    "title": "RwandAir announces direct flights to Frankfurt",
+    "title_en": "RwandAir announces direct flights to Frankfurt",
+    "summary": "RwandAir will launch direct flights between Kigali and Frankfurt on February 24, 2027, establishing the first air link between Rwanda and Germany, the national carrier announced Mo...",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-08",
+    "source": "The New Times",
+    "source_url": "https://www.newtimes.co.rw/article/41047/news/aviation/rwandair-announces-direct-flights-to-frankfurt",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-09"
   }
 ]

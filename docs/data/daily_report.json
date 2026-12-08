@@ -1,4 +1,26 @@
 {
-  "date": "2026-12-08",
-  "changes": []
+  "date": "2026-12-09",
+  "changes": [
+    {
+      "country": "라오스",
+      "flag": "🇱🇦",
+      "source": "🇺🇸 CDC",
+      "change": "Global Polio (CDC 2단계 (강화된 예방조치 권고)) → 글로벌 소아마비 (CDC 2단계 (강화된 예방조치 권고))",
+      "reason": "Some international destinations have circulating poliovirus. Before any international travel, make sure you are up to date on your polio vaccines."
+    },
+    {
+      "country": "말라위",
+      "flag": "🇲🇼",
+      "source": "🇺🇸 CDC",
+      "change": "Global Polio (CDC 2단계 (강화된 예방조치 권고)) → 글로벌 소아마비 (CDC 2단계 (강화된 예방조치 권고))",
+      "reason": "Some international destinations have circulating poliovirus. Before any international travel, make sure you are up to date on your polio vaccines."
+    },
+    {
+      "country": "탄자니아",
+      "flag": "🇹🇿",
+      "source": "🇺🇸 CDC",
+      "change": "Global Polio (CDC 2단계 (강화된 예방조치 권고)) → 글로벌 소아마비 (CDC 2단계 (강화된 예방조치 권고))",
+      "reason": "Some international destinations have circulating poliovirus. Before any international travel, make sure you are up to date on your polio vaccines."
+    }
+  ]
 }

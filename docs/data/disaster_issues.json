@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08 16:59",
+  "updated": "2026-12-09 08:11",
   "issues": [
+    {
+      "id": "usgs-us6000uh1e",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (82 km SE of Gorontalo, Indonesia)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (82 km SE of Gorontalo, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-08",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e",
+      "lat": 0.0628,
+      "lng": 123.6372,
+      "magnitude": 4.6
+    },
     {
       "id": "usgs-us6000ugww",
       "country": "인도네시아",
@@ -256,22 +272,6 @@
       "lat": 1.2493,
       "lng": 126.7949,
       "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000uetj",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.8 지진 발생 (179 km WSW of Gorontalo, Indonesia)",
-      "summary": "USGS 관측 기준 M4.8 규모의 지진이 발생했습니다 (179 km WSW of Gorontalo, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-01",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj",
-      "lat": 0.1998,
-      "lng": 121.4886,
-      "magnitude": 4.8
     }
   ]
 }
