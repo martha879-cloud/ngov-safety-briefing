@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09 08:11",
+  "updated": "2026-12-09 16:25",
   "issues": [
     {
       "id": "newsdata-001",
-      "country": "르완다",
+      "country": "도미니카공화국",
       "category": "transport",
       "severity": "low",
-      "title": "RwandAir announces direct flights to Frankfurt",
-      "title_en": "RwandAir announces direct flights to Frankfurt",
-      "summary": "RwandAir will launch direct flights between Kigali and Frankfurt on February 24, 2027, establishing the first air link between Rwanda and Germany, the national carrier announced Mo...",
+      "title": "Dominican Republic maintains COVID-19 surveillance at ports and airports",
+      "title_en": "Dominican Republic maintains COVID-19 surveillance at ports and airports",
+      "summary": "Santo Domingo.- The Dominican Republic is maintaining epidemiological surveillance at its ports and airports amid the international circulation of new COVID-19 variants, while expanding dengue prevention efforts nationwide, Public Health Minister Víctor […]",
       "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
       "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
       "published_at": "2026-12-08",
-      "source": "The New Times",
-      "source_url": "https://www.newtimes.co.rw/article/41047/news/aviation/rwandair-announces-direct-flights-to-frankfurt"
+      "source": "Dominican Today",
+      "source_url": "https://dominicantoday.com/dominican-republic-maintains-covid-19-surveillance-at-ports-and-airports/"
     }
   ]
 }
