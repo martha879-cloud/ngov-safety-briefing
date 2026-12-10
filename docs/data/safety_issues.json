@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 20:00",
+  "updated": "2026-12-11 08:11",
   "issues": [
     {
       "id": "인도네시아-2026-12-10-2",
@@ -13,19 +13,6 @@
       "published_at": "2026-12-10",
       "source": "외교부 해외안전공지",
       "source_url": "https://www.0404.go.kr/bbs/safetyNtc/272/detail2?ntnCd=181"
-    },
-    {
-      "id": "필리핀-2026-12-10-3",
-      "country": "필리핀",
-      "category": "health",
-      "severity": "medium",
-      "title": "뎅기열 확산 주의 안전공지(4차)",
-      "summary": "외교부 해외안전여행 안전공지에 등록된 최근 안전 관련 정보입니다.",
-      "volunteer_impact": "봉사단의 건강관리와 예방조치 확인이 필요할 수 있습니다.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-10",
-      "source": "외교부 해외안전공지",
-      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/1346461/detail2?ntnCd=252"
     },
     {
       "id": "케냐-2026-09-21-1",
