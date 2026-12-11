@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11 20:54",
+  "updated": "2026-12-12 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u5m4",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.9 지진 발생 (120 km SSE of Sarangani, Philippines)",
+      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (120 km SSE of Sarangani, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-11",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+      "lat": 4.3731,
+      "lng": 125.8271,
+      "magnitude": 4.9
+    },
     {
       "id": "usgs-us6000uhhj",
       "country": "인도네시아",
@@ -256,22 +272,6 @@
       "lat": 3.4155,
       "lng": 126.2691,
       "magnitude": 4.8
-    },
-    {
-      "id": "usgs-us6000ufsb",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (28 km S of Pandeglang, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (28 km S of Pandeglang, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-04",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb",
-      "lat": -6.5642,
-      "lng": 106.0604,
-      "magnitude": 4.5
     }
   ]
 }

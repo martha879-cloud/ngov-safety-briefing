@@ -6334,5 +6334,37 @@
     "source_url": "https://akipress.com/news:935832",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-11"
+  },
+  {
+    "id": "news-002",
+    "country": "페루",
+    "category": "health",
+    "severity": "high",
+    "title": "Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011)",
+    "title_en": "Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011)",
+    "summary": "Author summary Aedes aegypti plays a major role in spreading dengue virus (DENV) which causes dengue, a viral disease that affects millions worldwide. Preventing dengue largely depends on controlling mosquito populations, but accurately predicting when and where dengue cases will appear remains a challenge. In this study, we explored whether monitoring mosquito numbers or the presence of the DENV in mosquitoes could help predict human cases. Using statistical models, we studied the relationship among weekly mosquito numbers, mosquito DENV infection rates, and human dengue cases measured during a severe dengue outbreak in Iquitos, Peru. Our results indicate that when mosquito numbers rose, DENV infection rates in mosquitoes tended to increase four weeks later. Mosquito numbers, DENV infection rates in mosquitoes and a combined measure of both were similarly linked to human dengue cases, but lead times varied. Infection rates in mosquitoes informed most strongly cases occurring a week later, while mosquito numbers informed of cases occurring up to four weeks later. Given that one week is not enough time to implement an effective dengue prevention response, this finding suggests that monitoring virus levels in mosquitoes may not be an effective early warning strategy for dengue outbreaks.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-11",
+    "source": "PLOS (Public Library of Science)",
+    "source_url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014929",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-12"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "탄자니아",
+    "category": "health",
+    "severity": "low",
+    "title": "Tanzania calls for stronger ties with US, partners in its efforts to eliminate malaria by 2030",
+    "title_en": "Tanzania calls for stronger ties with US, partners in its efforts to eliminate malaria by 2030",
+    "summary": "WASHINGTON: TANZANIA has called for continued cooperation with the United States and other development partners to achieve its target of eliminating malaria by 2030, while highlighting increased domestic investment in the health sector. Tanzania’s Ambassador to the US, Dr Elsie Sia Kanza, made the call during a meeting in Washington, DC, which reviewed America’s 20-year … The post Tanzania calls for stronger ties with US, partners in its efforts to eliminate malaria by 2030 appeared first on Daily News.",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-11",
+    "source": "Daily News Tanzania",
+    "source_url": "https://dailynews.co.tz/tanzania-calls-for-stronger-ties-with-us-partners-in-its-efforts-to-eliminate-malaria-by-2030/",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-12"
   }
 ]

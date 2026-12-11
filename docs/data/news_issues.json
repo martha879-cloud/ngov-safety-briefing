@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-11 20:54",
+  "updated": "2026-12-12 08:11",
   "issues": [
     {
       "id": "news-002",
+      "country": "페루",
+      "category": "health",
+      "severity": "high",
+      "title": "Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011)",
+      "title_en": "Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011)",
+      "summary": "Author summary Aedes aegypti plays a major role in spreading dengue virus (DENV) which causes dengue, a viral disease that affects millions worldwide. Preventing dengue largely depends on controlling mosquito populations, but accurately predicting when and where dengue cases will appear remains a challenge. In this study, we explored whether monitoring mosquito numbers or the presence of the DENV in mosquitoes could help predict human cases. Using statistical models, we studied the relationship among weekly mosquito numbers, mosquito DENV infection rates, and human dengue cases measured during a severe dengue outbreak in Iquitos, Peru. Our results indicate that when mosquito numbers rose, DENV infection rates in mosquitoes tended to increase four weeks later. Mosquito numbers, DENV infection rates in mosquitoes and a combined measure of both were similarly linked to human dengue cases, but lead times varied. Infection rates in mosquitoes informed most strongly cases occurring a week later, while mosquito numbers informed of cases occurring up to four weeks later. Given that one week is not enough time to implement an effective dengue prevention response, this finding suggests that monitoring virus levels in mosquitoes may not be an effective early warning strategy for dengue outbreaks.",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-12-11",
+      "source": "PLOS (Public Library of Science)",
+      "source_url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014929"
+    },
+    {
+      "id": "news-003",
       "country": "페루",
       "category": "health",
       "severity": "low",
@@ -14,6 +28,34 @@
       "published_at": "2026-12-10",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru"
+    },
+    {
+      "id": "news-004",
+      "country": "요르단",
+      "category": "security",
+      "severity": "high",
+      "title": "Blackness” Resurfaces Amid String of Violent Black on Asian Crime * The Gateway Pundit * by Jordan Conradson",
+      "title_en": "Blackness” Resurfaces Amid String of Violent Black on Asian Crime * The Gateway Pundit * by Jordan Conradson",
+      "summary": "An interview where New York City Mayor Zohran Mamdani accuses Asian people of \"anti-blackness\" has resurfaced after he presided over a doubling of subway…",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-12-09",
+      "source": "The Gateway Pundit",
+      "source_url": "https://www.thegatewaypundit.com/2026/12/watch-video-mamdani-accusing-asians-extensive-anti-blackness/"
+    },
+    {
+      "id": "news-005",
+      "country": "요르단",
+      "category": "conflict",
+      "severity": "high",
+      "title": "JUST IN: Trump Declares Nidal Hasan’s Fort Hood Shooting, Which Obama Called “Workplace Violence,” an Act of Terrorism – Recognizes 14 Lives, Including Unborn Child * The Gateway Pundit * by Jordan Co",
+      "title_en": "JUST IN: Trump Declares Nidal Hasan’s Fort Hood Shooting, Which Obama Called “Workplace Violence,” an Act of Terrorism – Recognizes 14 Lives, Including Unborn Child * The Gateway Pundit * by Jordan Co",
+      "summary": "President Trump on Tuesday officially designated the Fort Hood shooting by Jihadist Nidal Hasan as an Act of Terrorism and declared that the number of victims…",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-12-09",
+      "source": "The Gateway Pundit",
+      "source_url": "https://www.thegatewaypundit.com/2026/12/just-trump-declares-nidal-hasans-fort-hood-shooting/"
     },
     {
       "id": "news-001",
