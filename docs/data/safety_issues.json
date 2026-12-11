@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-11 08:11",
+  "updated": "2026-12-11 20:53",
   "issues": [
     {
-      "id": "인도네시아-2026-12-10-2",
+      "id": "인도네시아-2026-12-11-1",
       "country": "인도네시아",
-      "category": "conflict",
+      "category": "official_notice",
       "severity": "medium",
-      "title": "자카르타, 자야푸라 시위 주의 안내(12/10)",
+      "title": "롯데건설 직원사칭 환전사기 주의",
       "summary": "외교부 해외안전여행 안전공지에 등록된 최근 안전 관련 정보입니다.",
       "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
       "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-10",
+      "published_at": "2026-12-11",
       "source": "외교부 해외안전공지",
-      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/272/detail2?ntnCd=181"
+      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/273/detail2?ntnCd=181"
     },
     {
-      "id": "케냐-2026-09-21-1",
-      "country": "케냐",
-      "category": "security",
-      "severity": "medium",
-      "title": "안내 아프리카 오지여행 관련 신변안전 유의 안내",
+      "id": "필리핀-2026-12-11-2",
+      "country": "필리핀",
+      "category": "official_notice",
+      "severity": "low",
+      "title": "연락두절 공고(이종성)",
       "summary": "외교부 해외안전여행 안전공지에 등록된 최근 안전 관련 정보입니다.",
       "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-09-21",
+      "recommended_action": "외교부 안전공지와 현지 상황을 지속적으로 확인하세요.",
+      "published_at": "2026-12-11",
       "source": "외교부 해외안전공지",
-      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/ATC0000000048648/detail"
+      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/1346462/detail2?ntnCd=252"
     }
   ]
 }

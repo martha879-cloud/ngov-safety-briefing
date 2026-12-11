@@ -6302,5 +6302,37 @@
     "source_url": "https://www.sfgate.com/news/world/article/us-embassy-warns-that-violent-gang-planning-22566352.php",
     "feed": "GNews",
     "first_seen_date": "2026-12-10"
+  },
+  {
+    "id": "news-002",
+    "country": "페루",
+    "category": "health",
+    "severity": "low",
+    "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+    "title_en": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+    "summary": "Pan American Health Organization says dengue cases are down across the region but up in countries like Peru and Ecuador.",
+    "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-10",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-11"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "키르기스스탄",
+    "category": "security",
+    "severity": "low",
+    "title": "Foreign Ministers of Kyrgyzstan and Portugal discuss sanctions and work within UN Security Council",
+    "title_en": "Foreign Ministers of Kyrgyzstan and Portugal discuss sanctions and work within UN Security Council",
+    "summary": "News and analytical articles about Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan.",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-10",
+    "source": "Akipress",
+    "source_url": "https://akipress.com/news:935832",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-11"
   }
 ]
