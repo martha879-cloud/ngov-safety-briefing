@@ -6366,5 +6366,53 @@
     "source_url": "https://dailynews.co.tz/tanzania-calls-for-stronger-ties-with-us-partners-in-its-efforts-to-eliminate-malaria-by-2030/",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-12"
+  },
+  {
+    "id": "news-005",
+    "country": "필리핀",
+    "category": "conflict",
+    "severity": "high",
+    "title": "Old American Tourist Slits College Student’s Throat Inside a Bar in Unprovoked Attack in the Philippines — Claims He Had Been “Fighting” for the U.S. Government and Was Asked by an Asset to “Kill Some",
+    "title_en": "Old American Tourist Slits College Student’s Throat Inside a Bar in Unprovoked Attack in the Philippines — Claims He Had Been “Fighting” for the U.S. Government and Was Asked by an Asset to “Kill Some",
+    "summary": "A horrific and apparently unprovoked killing in the Philippines has left a grieving family demanding justice as authorities investigate a 34-year-old American…",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-11",
+    "source": "The Gateway Pundit",
+    "source_url": "https://www.thegatewaypundit.com/2026/12/34-year-old-american-tourist-allegedly-slits-20/",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-12"
+  },
+  {
+    "id": "news-001",
+    "country": "인도네시아",
+    "category": "conflict",
+    "severity": "medium",
+    "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+    "title_en": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+    "summary": "Students and activists call for new referendum to determine Papua’s future amid escalating tensions.",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+    "published_at": "2026-12-10",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-12"
+  },
+  {
+    "id": "news-002",
+    "country": "인도네시아",
+    "category": "conflict",
+    "severity": "high",
+    "title": "Indonesians in riot-hit Papua rally for troop withdrawal",
+    "title_en": "Indonesians in riot-hit Papua rally for troop withdrawal",
+    "summary": "JAYAPURA, Indonesia — Hundreds of Papuans staged a protest in the restive region’s largest city on Thursday, urging the Indonesian government to withdraw troops from the region and investigate an attack last week that sparked deadly riots.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-10",
+    "source": "The Manila Times",
+    "source_url": "https://www.manilatimes.net/2026/12/11/world/asia-oceania/indonesians-in-riot-hit-papua-rally-for-troop-withdrawal/2488084",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-12"
   }
 ]
