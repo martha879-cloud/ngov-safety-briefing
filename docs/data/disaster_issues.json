@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12 21:05",
+  "updated": "2026-12-13 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u5wd",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (268 km NW of Abepura, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (268 km NW of Abepura, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-12",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd",
+      "lat": -1.1657,
+      "lng": 138.6842,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us7000u5ua",
       "country": "인도네시아",
@@ -269,8 +285,8 @@
       "published_at": "2026-12-06",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b",
-      "lat": 13.6002,
-      "lng": 125.613,
+      "lat": 13.5785,
+      "lng": 125.6555,
       "magnitude": 4.6
     },
     {
@@ -304,54 +320,6 @@
       "lat": -6.0846,
       "lng": 113.0772,
       "magnitude": 5.6
-    },
-    {
-      "id": "usgs-us6000ug08",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (92 km SW of Modisi, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (92 km SW of Modisi, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-05",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08",
-      "lat": -0.0184,
-      "lng": 123.7545,
-      "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000ug04",
-      "country": "페루",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.7 지진 발생 (88 km NW of Campo Verde, Peru)",
-      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (88 km NW of Campo Verde, Peru).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-05",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
-      "lat": -8.0127,
-      "lng": -75.459,
-      "magnitude": 4.7
-    },
-    {
-      "id": "usgs-us6000ufx6",
-      "country": "필리핀",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.8 지진 발생 (237 km SSE of Sarangani, Philippines)",
-      "summary": "USGS 관측 기준 M4.8 규모의 지진이 발생했습니다 (237 km SSE of Sarangani, Philippines).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-05",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
-      "lat": 3.4155,
-      "lng": 126.2691,
-      "magnitude": 4.8
     }
   ]
 }

@@ -6414,5 +6414,21 @@
     "source_url": "https://www.manilatimes.net/2026/12/11/world/asia-oceania/indonesians-in-riot-hit-papua-rally-for-troop-withdrawal/2488084",
     "feed": "GNews",
     "first_seen_date": "2026-12-12"
+  },
+  {
+    "id": "news-001",
+    "country": "이집트",
+    "category": "health",
+    "severity": "medium",
+    "title": "E coli outbreak linked to Egypt holidays leaves one dead and dozens ill",
+    "title_en": "E coli outbreak linked to Egypt holidays leaves one dead and dozens ill",
+    "summary": "There has been an increase of E coli cases among English holidaymakers returning from Egypt, the UK government warns.",
+    "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
+    "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+    "published_at": "2026-12-07",
+    "source": "The Independent",
+    "source_url": "https://www.independent.co.uk/travel/news-and-advice/e-coli-outbreak-egypt-sharm-el-sheikh-b3097857.html",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-13"
   }
 ]
