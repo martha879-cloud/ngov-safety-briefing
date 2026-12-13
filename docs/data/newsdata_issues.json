@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-13 18:53",
-  "issues": []
+  "updated": "2026-12-14 08:11",
+  "issues": [
+    {
+      "id": "newsdata-001",
+      "country": "도미니카공화국",
+      "category": "health",
+      "severity": "low",
+      "title": "Dominican Republic confirms first cholera case of 2026: Symptoms and prevention",
+      "title_en": "Dominican Republic confirms first cholera case of 2026: Symptoms and prevention",
+      "summary": "The Ministry of Public Health has confirmed the Dominican Republic’s first case of cholera in 2026, involving a patient residing in La Altagracia province. According to the epidemiological bulletin for week 46, […]",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-13",
+      "source": "Dominican Today",
+      "source_url": "https://dominicantoday.com/dominican-republic-confirms-first-cholera-case-of-2026-symptoms-and-prevention/"
+    }
+  ]
 }
