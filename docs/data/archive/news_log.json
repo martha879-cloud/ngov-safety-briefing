@@ -6430,5 +6430,37 @@
     "source_url": "https://www.independent.co.uk/travel/news-and-advice/e-coli-outbreak-egypt-sharm-el-sheikh-b3097857.html",
     "feed": "GNews",
     "first_seen_date": "2026-12-13"
+  },
+  {
+    "id": "news-002",
+    "country": "페루",
+    "category": "health",
+    "severity": "high",
+    "title": "Peru dengue deaths surge amid El Niño-fueled heat and rain",
+    "title_en": "Peru dengue deaths surge amid El Niño-fueled heat and rain",
+    "summary": "Dengue has killed 193 people in Peru so far this year, more than triple last year's death toll, health officials said Friday, linking the increase to unusually high temperatures and rains brought on by the El Niño weather phenomenon.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-12",
+    "source": "Medical Xpress",
+    "source_url": "https://medicalxpress.com/news/2026-12-peru-dengue-deaths-surge-el.html",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-13"
+  },
+  {
+    "id": "news-001",
+    "country": "케냐",
+    "category": "health",
+    "severity": "low",
+    "title": "MSF urges Kenya to unblock aid as disease hits camps",
+    "title_en": "MSF urges Kenya to unblock aid as disease hits camps",
+    "summary": "MSF urges Kenya to unblock aid as measles and potential cholera threaten refugees in camps amid blocked humanitarian relief.",
+    "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-11",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/sci-tech/health/msf-urges-kenya-to-unblock-aid-as-disease-hits-camps/article71803868.ece",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-13"
   }
 ]

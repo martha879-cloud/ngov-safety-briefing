@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13 08:11",
+  "updated": "2026-12-13 18:53",
   "issues": [
+    {
+      "id": "usgs-us7000u5yi",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (83 km SSE of Amahai, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (83 km SSE of Amahai, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-13",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi",
+      "lat": -4.0636,
+      "lng": 129.1467,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us7000u5wd",
       "country": "인도네시아",
@@ -304,22 +320,6 @@
       "lat": -10.3308,
       "lng": 122.7149,
       "magnitude": 5.2
-    },
-    {
-      "id": "usgs-us6000ug1q",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.6 지진 발생 (112 km NNE of Bangkalan, Indonesia)",
-      "summary": "USGS 관측 기준 M5.6 규모의 지진이 발생했습니다 (112 km NNE of Bangkalan, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-06",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
-      "lat": -6.0846,
-      "lng": 113.0772,
-      "magnitude": 5.6
     }
   ]
 }
