@@ -1,33 +1,4 @@
 {
-  "updated": "2026-12-14 19:24",
-  "issues": [
-    {
-      "id": "newsdata-001",
-      "country": "우간다",
-      "category": "transport",
-      "severity": "low",
-      "title": "Uganda Airlines crowned Corporate Games champions",
-      "title_en": "Uganda Airlines crowned Corporate Games champions",
-      "summary": "Uganda Airlines have been crowned the overall champions of Season Nine of the Uganda Corporate Games, capping off a campaign that brought together more than 35 corporate institutions across 17 sporting disciplines. Speaking at the Corporate Gala Awards in Kampala, organisers and sports administrators also announced major expansion plans for the league’s 10th anniversary in […]",
-      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
-      "published_at": "2026-12-13",
-      "source": "Nation Television Uganda",
-      "source_url": "https://ntv.co.ug/news/uganda-airlines-crowned-corporate-games-champions"
-    },
-    {
-      "id": "newsdata-002",
-      "country": "도미니카공화국",
-      "category": "health",
-      "severity": "low",
-      "title": "Dominican Republic reports 56 new dengue cases as DENV-2 raises concerns",
-      "title_en": "Dominican Republic reports 56 new dengue cases as DENV-2 raises concerns",
-      "summary": "The Ministry of Public Health has reported 56 new dengue cases in its bulletin for epidemiological week 46, bringing the total number of reported infections in the Dominican Republic to 757 in […]",
-      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
-      "published_at": "2026-12-13",
-      "source": "Dominican Today",
-      "source_url": "https://dominicantoday.com/dominican-republic-reports-56-new-dengue-cases-as-denv-2-raises-concerns/"
-    }
-  ]
+  "updated": "2026-12-15 08:11",
+  "issues": []
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14 19:24",
+  "updated": "2026-12-15 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u642",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (31 km NNW of Bima, Indonesia)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (31 km NNW of Bima, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-14",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+      "lat": -8.2103,
+      "lng": 118.5908,
+      "magnitude": 4.6
+    },
     {
       "id": "usgs-us7000u61x",
       "country": "필리핀",
@@ -272,22 +288,6 @@
       "lat": -8.3377,
       "lng": 116.7154,
       "magnitude": 5
-    },
-    {
-      "id": "usgs-us6000ug9i",
-      "country": "필리핀",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (6 km SE of Jovellar, Philippines)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (6 km SE of Jovellar, Philippines).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-07",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
-      "lat": 7.0329,
-      "lng": 126.5007,
-      "magnitude": 4.5
     }
   ]
 }
