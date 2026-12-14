@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14 08:11",
+  "updated": "2026-12-14 19:24",
   "issues": [
+    {
+      "id": "usgs-us7000u61x",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (21 km ENE of Bagacay, Philippines)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (21 km ENE of Bagacay, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-13",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x",
+      "lat": 13.0392,
+      "lng": 124.3263,
+      "magnitude": 4.6
+    },
     {
       "id": "usgs-us7000u5yi",
       "country": "인도네시아",
@@ -16,6 +32,22 @@
       "lat": -4.0636,
       "lng": 129.1467,
       "magnitude": 4.5
+    },
+    {
+      "id": "usgs-us7000u5y4",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (96 km ENE of Barcelona, Philippines)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (96 km ENE of Barcelona, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-13",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4",
+      "lat": 8.372,
+      "lng": 127.2791,
+      "magnitude": 4.6
     },
     {
       "id": "usgs-us7000u5wd",
@@ -246,48 +278,16 @@
       "country": "필리핀",
       "category": "natural_disaster",
       "severity": "low",
-      "title": "M4.6 지진 발생 (2 km ESE of Tarragona, Philippines)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (2 km ESE of Tarragona, Philippines).",
+      "title": "M4.5 지진 발생 (6 km SE of Jovellar, Philippines)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (6 km SE of Jovellar, Philippines).",
       "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
       "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
       "published_at": "2026-12-07",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
-      "lat": 7.0431,
-      "lng": 126.4695,
-      "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us6000ug8f",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (71 km S of Gorontalo, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (71 km S of Gorontalo, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-07",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
-      "lat": -0.1038,
-      "lng": 123.1042,
-      "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us6000ug75",
-      "country": "과테말라",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.0 지진 발생 (6 km WNW of Santa Ana Huista, Guatemala)",
-      "summary": "USGS 관측 기준 M5.0 규모의 지진이 발생했습니다 (6 km WNW of Santa Ana Huista, Guatemala).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-07",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
-      "lat": 15.697,
-      "lng": -91.8821,
-      "magnitude": 5
+      "lat": 7.0329,
+      "lng": 126.5007,
+      "magnitude": 4.5
     }
   ]
 }
