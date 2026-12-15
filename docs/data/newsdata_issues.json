@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-16 01:22",
-  "issues": []
+  "updated": "2026-12-16 08:16",
+  "issues": [
+    {
+      "id": "newsdata-001",
+      "country": "우간다",
+      "category": "health",
+      "severity": "low",
+      "title": "Museveni launches Ugandan-made malaria drugs, pledges support for Dei BioPharma",
+      "title_en": "Museveni launches Ugandan-made malaria drugs, pledges support for Dei BioPharma",
+      "summary": "Matugga, Uganda – President Yoweri Museveni has launched six malaria medicines made by Dei BioPharma and told ministers to take charge of the power and water supply the company needs to expand production. Speaking at the company’s plant in Matugga, Wakiso District, on Tuesday, Museveni said the government, rather than founder Dr Matthias Magoola, should […] The post Museveni launches Ugandan-made malaria drugs, pledges support for Dei BioPharma appeared first on Watchdog Uganda.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-15",
+      "source": "Watchdog Uganda",
+      "source_url": "https://www.watchdoguganda.com/news/20261215/202752/museveni-launches-ugandan-made-malaria-drugs-pledges-support-for-dei-biopharma.html"
+    }
+  ]
 }

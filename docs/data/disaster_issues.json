@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-16 01:22",
+  "updated": "2026-12-16 08:16",
   "issues": [
+    {
+      "id": "usgs-us7000u6e5",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (140 km NW of Tobelo, Indonesia)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (140 km NW of Tobelo, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-15",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
+      "lat": 2.6408,
+      "lng": 127.1355,
+      "magnitude": 4.6
+    },
+    {
+      "id": "usgs-us7000u6dw",
+      "country": "키르기스스탄",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.7 지진 발생 (92 km SE of Gul’cha, Kyrgyzstan)",
+      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (92 km SE of Gul’cha, Kyrgyzstan).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-15",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+      "lat": 39.6885,
+      "lng": 74.1655,
+      "magnitude": 4.7
+    },
+    {
+      "id": "usgs-us7000u6bu",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.9 지진 발생 (271 km SSW of Pagar Alam, Indonesia)",
+      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (271 km SSW of Pagar Alam, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-15",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
+      "lat": -6.2893,
+      "lng": 102.2964,
+      "magnitude": 4.9
+    },
     {
       "id": "usgs-us7000u6br",
       "country": "필리핀",
@@ -335,22 +383,6 @@
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70",
       "lat": -6.0713,
       "lng": 131.4254,
-      "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us6000uh1e",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (82 km SE of Gorontalo, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (82 km SE of Gorontalo, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-08",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e",
-      "lat": 0.0628,
-      "lng": 123.6372,
       "magnitude": 4.6
     }
   ]
