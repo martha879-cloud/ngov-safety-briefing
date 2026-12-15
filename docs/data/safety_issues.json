@@ -1,18 +1,4 @@
 {
-  "updated": "2026-12-15 08:11",
-  "issues": [
-    {
-      "id": "페루-2026-12-14-1",
-      "country": "페루",
-      "category": "health",
-      "severity": "low",
-      "title": "[안전공지] 페루 내 뎅기열 확산에 따른 보건 비상사태 선포",
-      "summary": "외교부 해외안전여행 안전공지에 등록된 최근 안전 관련 정보입니다.",
-      "volunteer_impact": "봉사단의 건강관리와 예방조치 확인이 필요할 수 있습니다.",
-      "recommended_action": "외교부 안전공지와 현지 상황을 지속적으로 확인하세요.",
-      "published_at": "2026-12-14",
-      "source": "외교부 해외안전공지",
-      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/1347604/detail2?ntnCd=243"
-    }
-  ]
+  "updated": "2026-12-16 01:21",
+  "issues": []
 }

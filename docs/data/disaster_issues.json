@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-15 08:11",
+  "updated": "2026-12-16 01:22",
   "issues": [
+    {
+      "id": "usgs-us7000u6br",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.9 지진 발생 (3 km WNW of Nuing, Philippines)",
+      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (3 km WNW of Nuing, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-15",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
+      "lat": 5.6486,
+      "lng": 125.4073,
+      "magnitude": 4.9
+    },
+    {
+      "id": "usgs-us7000u6bq",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.7 지진 발생 (6 km NW of Sarangani, Philippines)",
+      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (6 km NW of Sarangani, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-15",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
+      "lat": 5.446,
+      "lng": 125.4266,
+      "magnitude": 4.7
+    },
+    {
+      "id": "usgs-us7000u69t",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.7 지진 발생 (125 km WNW of Ternate, Indonesia)",
+      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (125 km WNW of Ternate, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-15",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
+      "lat": 1.2987,
+      "lng": 126.378,
+      "magnitude": 4.7
+    },
+    {
+      "id": "usgs-us7000u694",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.7 지진 발생 (14 km W of Sarangani, Philippines)",
+      "summary": "USGS 관측 기준 M4.7 규모의 지진이 발생했습니다 (14 km W of Sarangani, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-15",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+      "lat": 5.4061,
+      "lng": 125.3333,
+      "magnitude": 4.7
+    },
     {
       "id": "usgs-us7000u642",
       "country": "인도네시아",
@@ -194,6 +258,22 @@
       "magnitude": 5.1
     },
     {
+      "id": "usgs-us6000uheb",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (42 km SW of Sigli, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (42 km SW of Sigli, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-10",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb",
+      "lat": 5.105,
+      "lng": 95.6929,
+      "magnitude": 4.5
+    },
+    {
       "id": "usgs-us6000uhb3",
       "country": "인도네시아",
       "category": "natural_disaster",
@@ -272,22 +352,6 @@
       "lat": 0.0628,
       "lng": 123.6372,
       "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us6000ugww",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.0 지진 발생 (18 km NNE of Labuan Lombok, Indonesia)",
-      "summary": "USGS 관측 기준 M5.0 규모의 지진이 발생했습니다 (18 km NNE of Labuan Lombok, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-08",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
-      "lat": -8.3377,
-      "lng": 116.7154,
-      "magnitude": 5
     }
   ]
 }

@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-15 08:11",
-  "issues": []
+  "updated": "2026-12-16 01:21",
+  "issues": [
+    {
+      "id": "news-001",
+      "country": "필리핀",
+      "category": "security",
+      "severity": "low",
+      "title": "UN backs Philippines’ fight vs corruption, organized crime",
+      "title_en": "UN backs Philippines’ fight vs corruption, organized crime",
+      "summary": "THE United Nations Office on Drugs and Crime (UNODC) affirmed its support for the Philippine government’s efforts to combat corruption, financial crime, cybercrime and transnational organized crime.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-13",
+      "source": "The Manila Times",
+      "source_url": "https://www.manilatimes.net/2026/12/14/news/national/un-backs-philippines-fight-vs-corruption-organized-crime/2489191"
+    }
+  ]
 }
