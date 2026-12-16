@@ -6574,5 +6574,21 @@
     "source_url": "https://www.newvision.co.ug/category/health/museveni-launches-ugandas-six-indigenous-anti-NV_245871_122026",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-16"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "요르단",
+    "category": "conflict",
+    "severity": "high",
+    "title": "Jordan Condemns Armed Attack in Pakistan’s Balochistan",
+    "title_en": "Jordan Condemns Armed Attack in Pakistan’s Balochistan",
+    "summary": "Jordan’s Ministry of Foreign Affairs and Expatriates on Wednesday condemned an armed attack in Pakistan’s Balochistan province that resulted in the deaths of civilians and a soldier and left several others injured.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 협력기관 및 담당자와 즉시 상황을 공유하고 활동 지속 여부를 검토하세요.",
+    "published_at": "2026-12-16",
+    "source": "Jordan News | Latest News From Jordan, Mena",
+    "source_url": "https://www.jordannews.jo/Section-109/News/Jordan-Condemns-Armed-Attack-in-Pakistan-s-Balochistan-60165",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-17"
   }
 ]

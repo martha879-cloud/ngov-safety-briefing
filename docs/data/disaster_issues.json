@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16 19:03",
+  "updated": "2026-12-17 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u6iq",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.9 지진 발생 (27 km E of Marihatag, Philippines)",
+      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (27 km E of Marihatag, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-16",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
+      "lat": 8.7919,
+      "lng": 126.5443,
+      "magnitude": 4.9
+    },
     {
       "id": "usgs-us7000u6gr",
       "country": "페루",
@@ -336,54 +352,6 @@
       "lat": 5.105,
       "lng": 95.6929,
       "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000uhb3",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.0 지진 발생 (61 km SSW of Trenggalek, Indonesia)",
-      "summary": "USGS 관측 기준 M5.0 규모의 지진이 발생했습니다 (61 km SSW of Trenggalek, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-09",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3",
-      "lat": -8.5909,
-      "lng": 111.4983,
-      "magnitude": 5
-    },
-    {
-      "id": "usgs-us6000uh7f",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (133 km SW of Bandar Lampung, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (133 km SW of Bandar Lampung, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-09",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f",
-      "lat": -6.3793,
-      "lng": 104.5226,
-      "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us6000uh77",
-      "country": "필리핀",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.3 지진 발생 (268 km SSE of Tabiauan, Philippines)",
-      "summary": "USGS 관측 기준 M5.3 규모의 지진이 발생했습니다 (268 km SSE of Tabiauan, Philippines).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-09",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
-      "lat": 3.8238,
-      "lng": 122.9091,
-      "magnitude": 5.3
     }
   ]
 }
