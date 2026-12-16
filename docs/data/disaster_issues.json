@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16 08:16",
+  "updated": "2026-12-16 19:03",
   "issues": [
+    {
+      "id": "usgs-us7000u6gr",
+      "country": "페루",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (120 km WSW of Santiago de Cao, Peru)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (120 km WSW of Santiago de Cao, Peru).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-16",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr",
+      "lat": -8.4169,
+      "lng": -80.2337,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us7000u6e5",
       "country": "인도네시아",
@@ -368,22 +384,6 @@
       "lat": 3.8238,
       "lng": 122.9091,
       "magnitude": 5.3
-    },
-    {
-      "id": "usgs-us6000uh70",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (154 km WSW of Tual, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (154 km WSW of Tual, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-09",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70",
-      "lat": -6.0713,
-      "lng": 131.4254,
-      "magnitude": 4.6
     }
   ]
 }

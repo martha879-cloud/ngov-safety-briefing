@@ -6542,5 +6542,37 @@
     "source_url": "https://www.watchdoguganda.com/news/20261215/202752/museveni-launches-ugandan-made-malaria-drugs-pledges-support-for-dei-biopharma.html",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-16"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "키르기스스탄",
+    "category": "conflict",
+    "severity": "high",
+    "title": "Large-scale cyberattacks hitting banks in Kyrgyzstan – report",
+    "title_en": "Large-scale cyberattacks hitting banks in Kyrgyzstan – report",
+    "summary": "Banks in Kyrgyzstan are said to have come under large-scale, targeted cyberattacks that have forced some to suspend services temporarily.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 협력기관 및 담당자와 즉시 상황을 공유하고 활동 지속 여부를 검토하세요.",
+    "published_at": "2026-12-15",
+    "source": "Bne Intellinews",
+    "source_url": "https://www.intellinews.com/large-scale-cyberattacks-hitting-banks-in-kyrgyzstan-report/",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-16"
+  },
+  {
+    "id": "newsdata-002",
+    "country": "우간다",
+    "category": "health",
+    "severity": "low",
+    "title": "Museveni launches Uganda's six indigenous anti-malarial drugs to end reliance on imports",
+    "title_en": "Museveni launches Uganda's six indigenous anti-malarial drugs to end reliance on imports",
+    "summary": "The President warned against attempts to steal or expose the intellectual property behind locally developed medicines, saying the government would not hesitate to open criminal cases against individuals involved in such activities.",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-15",
+    "source": "New Vision",
+    "source_url": "https://www.newvision.co.ug/category/health/museveni-launches-ugandas-six-indigenous-anti-NV_245871_122026",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-16"
   }
 ]
