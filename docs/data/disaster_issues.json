@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 08:11",
+  "updated": "2026-12-17 11:57",
   "issues": [
     {
       "id": "usgs-us7000u6iq",
@@ -336,22 +336,6 @@
       "lat": -7.9559,
       "lng": 130.2902,
       "magnitude": 5.1
-    },
-    {
-      "id": "usgs-us6000uheb",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (42 km SW of Sigli, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (42 km SW of Sigli, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-10",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb",
-      "lat": 5.105,
-      "lng": 95.6929,
-      "magnitude": 4.5
     }
   ]
 }
