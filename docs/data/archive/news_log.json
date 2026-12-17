@@ -6590,5 +6590,53 @@
     "source_url": "https://www.jordannews.jo/Section-109/News/Jordan-Condemns-Armed-Attack-in-Pakistan-s-Balochistan-60165",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-17"
+  },
+  {
+    "id": "news-003",
+    "country": "모로코",
+    "category": "conflict",
+    "severity": "high",
+    "title": "'Morocco's greatest advantage': scathing attack and Spanish frustration over the race for the 2030 World Cup final",
+    "title_en": "'Morocco's greatest advantage': scathing attack and Spanish frustration over the race for the 2030 World Cup final",
+    "summary": "A Spanish journalist has lamented his country's position in the race with Morocco to host the 2030 World Cup final, pointing to the strength of the African nation's position.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-17",
+    "source": "Yardbarker",
+    "source_url": "https://www.yardbarker.com/soccer/articles/moroccos_greatest_advantage_scathing_attack_and_spanish_frustration_over_the_race_for_the_2030_world_cup_final/s1_17790_44724839",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-18"
+  },
+  {
+    "id": "news-004",
+    "country": "페루",
+    "category": "health",
+    "severity": "high",
+    "title": "Peru declares 90-day nationwide health emergency as El Niño causes dengue fears: 300,000 young people to be vaccinated, 3 million homes to be inspected",
+    "title_en": "Peru declares 90-day nationwide health emergency as El Niño causes dengue fears: 300,000 young people to be vaccinated, 3 million homes to be inspected",
+    "summary": "Peru just sounded the alarm across the whole country, declaring a nationwide public health emergency for 90 days as authorities brace for a potential",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-17",
+    "source": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/etimes/wellness/peru-declares-90-day-nationwide-health-emergency-as-el-nio-causes-dengue-fears-300000-young-people-to-be-vaccinated-3-million-homes-to-be-inspected/articleshow/136807826.cms",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-18"
+  },
+  {
+    "id": "news-005",
+    "country": "페루",
+    "category": "health",
+    "severity": "high",
+    "title": "Peru declares 90-day health emergency over dengue",
+    "title_en": "Peru declares 90-day health emergency over dengue",
+    "summary": "Peru declared a health emergency Sunday after a surge in dengue cases, with health officials linking the increase to unusually high temperatures and rains brought on by El Niño. The measure, published in the government gazette, will last 90 days and covers all 24 of the country's departments and the province of Callao, which borders Lima.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-14",
+    "source": "Medical Xpress",
+    "source_url": "https://medicalxpress.com/news/2026-12-peru-declares-day-health-emergency.html",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-18"
   }
 ]

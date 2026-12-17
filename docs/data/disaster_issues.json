@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-17 11:57",
+  "updated": "2026-12-18 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u6td",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.8 지진 발생 (94 km N of Ruteng, Indonesia)",
+      "summary": "USGS 관측 기준 M4.8 규모의 지진이 발생했습니다 (94 km N of Ruteng, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-17",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
+      "lat": -7.7548,
+      "lng": 120.4365,
+      "magnitude": 4.8
+    },
+    {
+      "id": "usgs-us7000u6t1",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.1 지진 발생 (80 km N of Ruteng, Indonesia)",
+      "summary": "USGS 관측 기준 M5.1 규모의 지진이 발생했습니다 (80 km N of Ruteng, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-17",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1",
+      "lat": -7.8869,
+      "lng": 120.3596,
+      "magnitude": 5.1
+    },
     {
       "id": "usgs-us7000u6iq",
       "country": "필리핀",
@@ -320,22 +352,6 @@
       "lat": 4.3731,
       "lng": 125.8271,
       "magnitude": 4.9
-    },
-    {
-      "id": "usgs-us6000uhhj",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.1 지진 발생 (Pulau Pulau Tanimbar, Indonesia)",
-      "summary": "USGS 관측 기준 M5.1 규모의 지진이 발생했습니다 (Pulau Pulau Tanimbar, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-10",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
-      "lat": -7.9559,
-      "lng": 130.2902,
-      "magnitude": 5.1
     }
   ]
 }
