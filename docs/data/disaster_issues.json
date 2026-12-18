@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-18 10:54",
+  "updated": "2026-12-19 08:16",
   "issues": [
+    {
+      "id": "usgs-us7000u74t",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (123 km WSW of Gorontalo, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (123 km WSW of Gorontalo, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-18",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+      "lat": 0.256,
+      "lng": 121.9855,
+      "magnitude": 4.5
+    },
+    {
+      "id": "usgs-us7000u6yx",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.9 지진 발생 (76 km SSW of Ende, Indonesia)",
+      "summary": "USGS 관측 기준 M5.9 규모의 지진이 발생했습니다 (76 km SSW of Ende, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-18",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+      "lat": -9.4871,
+      "lng": 121.3981,
+      "magnitude": 5.9
+    },
+    {
+      "id": "usgs-us7000u6xp",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (277 km SSW of Ambon, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (277 km SSW of Ambon, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-18",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
+      "lat": -5.932,
+      "lng": 127.0568,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us7000u6td",
       "country": "인도네시아",
@@ -336,22 +384,6 @@
       "lat": 2.7403,
       "lng": 126.7571,
       "magnitude": 5
-    },
-    {
-      "id": "usgs-us7000u5m4",
-      "country": "필리핀",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.9 지진 발생 (120 km SSE of Sarangani, Philippines)",
-      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (120 km SSE of Sarangani, Philippines).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-11",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
-      "lat": 4.3731,
-      "lng": 125.8271,
-      "magnitude": 4.9
     }
   ]
 }
