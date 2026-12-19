@@ -619,6 +619,11 @@
       "date": "2026-12-19",
       "status": "green",
       "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
+      "status": "green",
+      "severity_num": 0
     }
   ],
   "라오스": [
@@ -1241,6 +1246,11 @@
       "date": "2026-12-19",
       "status": "green",
       "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
+      "status": "red",
+      "severity_num": 3
     }
   ],
   "몽골": [
@@ -1861,6 +1871,11 @@
     },
     {
       "date": "2026-12-19",
+      "status": "green",
+      "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
       "status": "green",
       "severity_num": 0
     }
@@ -2485,6 +2500,11 @@
       "date": "2026-12-19",
       "status": "yellow",
       "severity_num": 1
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "베트남": [
@@ -3105,6 +3125,11 @@
     },
     {
       "date": "2026-12-19",
+      "status": "green",
+      "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
       "status": "green",
       "severity_num": 0
     }
@@ -3729,6 +3754,11 @@
       "date": "2026-12-19",
       "status": "green",
       "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
+      "status": "yellow",
+      "severity_num": 1
     }
   ],
   "캄보디아": [
@@ -4351,6 +4381,11 @@
       "date": "2026-12-19",
       "status": "green",
       "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "필리핀": [
@@ -4973,6 +5008,11 @@
       "date": "2026-12-19",
       "status": "green",
       "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
+      "status": "red",
+      "severity_num": 3
     }
   ],
   "키르기스스탄": [
@@ -5593,6 +5633,11 @@
     },
     {
       "date": "2026-12-19",
+      "status": "green",
+      "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
       "status": "green",
       "severity_num": 0
     }
@@ -6217,6 +6262,11 @@
       "date": "2026-12-19",
       "status": "yellow",
       "severity_num": 1
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "말라위": [
@@ -6837,6 +6887,11 @@
     },
     {
       "date": "2026-12-19",
+      "status": "green",
+      "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
       "status": "green",
       "severity_num": 0
     }
@@ -7461,6 +7516,11 @@
       "date": "2026-12-19",
       "status": "green",
       "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "우간다": [
@@ -8081,6 +8141,11 @@
     },
     {
       "date": "2026-12-19",
+      "status": "orange",
+      "severity_num": 2
+    },
+    {
+      "date": "2026-12-20",
       "status": "orange",
       "severity_num": 2
     }
@@ -8705,6 +8770,11 @@
       "date": "2026-12-19",
       "status": "green",
       "severity_num": 0
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "탄자니아": [
@@ -9327,6 +9397,11 @@
       "date": "2026-12-19",
       "status": "yellow",
       "severity_num": 1
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "케냐": [
@@ -9949,6 +10024,11 @@
       "date": "2026-12-19",
       "status": "yellow",
       "severity_num": 1
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "과테말라": [
@@ -10569,6 +10649,11 @@
     },
     {
       "date": "2026-12-19",
+      "status": "yellow",
+      "severity_num": 1
+    },
+    {
+      "date": "2026-12-20",
       "status": "yellow",
       "severity_num": 1
     }
@@ -11193,6 +11278,11 @@
       "date": "2026-12-19",
       "status": "yellow",
       "severity_num": 1
+    },
+    {
+      "date": "2026-12-20",
+      "status": "yellow",
+      "severity_num": 1
     }
   ],
   "페루": [
@@ -11815,6 +11905,11 @@
       "date": "2026-12-19",
       "status": "yellow",
       "severity_num": 1
+    },
+    {
+      "date": "2026-12-20",
+      "status": "orange",
+      "severity_num": 2
     }
   ],
   "요르단": [
@@ -12435,6 +12530,11 @@
     },
     {
       "date": "2026-12-19",
+      "status": "orange",
+      "severity_num": 2
+    },
+    {
+      "date": "2026-12-20",
       "status": "orange",
       "severity_num": 2
     }
