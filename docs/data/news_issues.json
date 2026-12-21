@@ -1,19 +1,4 @@
 {
-  "updated": "2026-12-21 10:47",
-  "issues": [
-    {
-      "id": "news-001",
-      "country": "필리핀",
-      "category": "conflict",
-      "severity": "medium",
-      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-      "title_en": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-      "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-19",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
-    }
-  ]
+  "updated": "2026-12-22 08:11",
+  "issues": []
 }

@@ -1,18 +1,4 @@
 {
-  "updated": "2026-12-21 10:47",
-  "issues": [
-    {
-      "id": "이집트-2026-12-20-1",
-      "country": "이집트",
-      "category": "official_notice",
-      "severity": "high",
-      "title": "홍해 및 중동 해역 내 선박 피격 등 관련 안전 유의 안내",
-      "summary": "외교부 해외안전여행 안전공지에 등록된 최근 안전 관련 정보입니다.",
-      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 우선 확인이 필요합니다.",
-      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
-      "published_at": "2026-12-20",
-      "source": "외교부 해외안전공지",
-      "source_url": "https://www.0404.go.kr/bbs/safetyNtc/1345781/detail2?ntnCd=178"
-    }
-  ]
+  "updated": "2026-12-22 08:11",
+  "issues": []
 }

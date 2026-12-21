@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-21 10:47",
+  "updated": "2026-12-22 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u7nf",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (136 km S of Dampit, Indonesia)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (136 km S of Dampit, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-21",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+      "lat": -9.4352,
+      "lng": 112.8761,
+      "magnitude": 4.6
+    },
+    {
+      "id": "usgs-us7000u7n8",
+      "country": "탄자니아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.9 지진 발생 (28 km W of Liuli, Tanzania)",
+      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (28 km W of Liuli, Tanzania).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-21",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
+      "lat": -11.1023,
+      "lng": 34.3729,
+      "magnitude": 4.9
+    },
     {
       "id": "usgs-us7000u7e5",
       "country": "인도네시아",
@@ -336,22 +368,6 @@
       "lat": 5.4061,
       "lng": 125.3333,
       "magnitude": 4.7
-    },
-    {
-      "id": "usgs-us7000u642",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (31 km NNW of Bima, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (31 km NNW of Bima, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-14",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
-      "lat": -8.2103,
-      "lng": 118.5908,
-      "magnitude": 4.6
     }
   ]
 }
