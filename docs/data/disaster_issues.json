@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 12:02",
+  "updated": "2026-12-24 08:11",
   "issues": [
     {
       "id": "usgs-us7000u7v7",
@@ -256,22 +256,6 @@
       "lat": -7.8869,
       "lng": 120.3596,
       "magnitude": 5.1
-    },
-    {
-      "id": "usgs-us7000u6iq",
-      "country": "필리핀",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.9 지진 발생 (27 km E of Marihatag, Philippines)",
-      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (27 km E of Marihatag, Philippines).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-16",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
-      "lat": 8.7919,
-      "lng": 126.5443,
-      "magnitude": 4.9
     }
   ]
 }
