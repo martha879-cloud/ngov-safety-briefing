@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-24 11:59",
-  "issues": []
+  "updated": "2026-12-25 08:11",
+  "issues": [
+    {
+      "id": "newsdata-001",
+      "country": "우간다",
+      "category": "security",
+      "severity": "low",
+      "title": "OP-ED: Beyond the Transition: Why Gen. Muhoozi Kainerugaba Represents Continuity and Security for Uganda",
+      "title_en": "OP-ED: Beyond the Transition: Why Gen. Muhoozi Kainerugaba Represents Continuity and Security for Uganda",
+      "summary": "By Charles Lwanga As Uganda approaches a pivotal chapter in its modern political history , the question of who will eventually succeed President Yoweri Museveni has moved to the forefront of national and regional discourse. For millions of Ugandans particularly a youthful demographic looking for stability paired with generational renewal, Gen. Muhoozi Kainerugaba has emerged […] The post OP-ED: Beyond the Transition: Why Gen. Muhoozi Kainerugaba Represents Continuity and Security for Uganda appeared first on Watchdog Uganda.",
+      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+      "published_at": "2026-12-24",
+      "source": "Watchdog Uganda",
+      "source_url": "https://www.watchdoguganda.com/op-ed/20261224/203199/op-ed-beyond-the-transition-why-gen-muhoozi-kainerugaba-represents-continuity-and-security-for-uganda.html"
+    }
+  ]
 }
