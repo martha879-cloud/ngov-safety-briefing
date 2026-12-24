@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24 08:11",
+  "updated": "2026-12-24 11:59",
   "issues": [
+    {
+      "id": "usgs-us7000u890",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (254 km SSE of Amahai, Indonesia)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (254 km SSE of Amahai, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-24",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890",
+      "lat": -5.4834,
+      "lng": 129.7653,
+      "magnitude": 4.6
+    },
     {
       "id": "usgs-us7000u7v7",
       "country": "인도네시아",

@@ -1,33 +1,4 @@
 {
-  "updated": "2026-12-24 08:11",
-  "issues": [
-    {
-      "id": "newsdata-001",
-      "country": "우간다",
-      "category": "conflict",
-      "severity": "low",
-      "title": "UNICEF and Marriott turn hotel stays into hope for Uganda’s children",
-      "title_en": "UNICEF and Marriott turn hotel stays into hope for Uganda’s children",
-      "summary": "Just two minutes. That was all it took for the two principals to append their signatures on the morning of December 17, 2026. Moments later, Dr Robin Nandy, UNICEF Representative to Uganda, and Mustapha Fodil, Multi-Property General Manager of Kampala Marriott Hotel and Marriott Executive Apartments, shook hands, sealing a partnership that offers a brighter […] The post UNICEF and Marriott turn hotel stays into hope for Uganda’s children appeared first on The Observer Media Ltd.",
-      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
-      "published_at": "2026-12-23",
-      "source": "The Observer",
-      "source_url": "https://observer.ug/news/unicef-and-marriott-turn-hotel-stays-into-hope-for-ugandas-children/"
-    },
-    {
-      "id": "newsdata-002",
-      "country": "케냐",
-      "category": "conflict",
-      "severity": "low",
-      "title": "Gachagua challenges Ruto to account for 28 Kenyans after denying ordering police shootings",
-      "title_en": "Gachagua challenges Ruto to account for 28 Kenyans after denying ordering police shootings",
-      "summary": "NAIROBI, Kenya, Dec 23 — Former Deputy President Rigathi Gachagua has challenged President William Ruto to account for young Kenyans killed or reported missing during anti-government protests, accusing him of…",
-      "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
-      "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
-      "published_at": "2026-12-23",
-      "source": "Capital News",
-      "source_url": "https://capitalfm.africa/gachagua-challenges-ruto-to-account-for-28-kenyans-after-denying-ordering-police-shootings/"
-    }
-  ]
+  "updated": "2026-12-24 11:59",
+  "issues": []
 }
