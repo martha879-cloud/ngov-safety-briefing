@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-25 11:57",
+  "updated": "2026-12-26 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u8jv",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.5 지진 발생 (199 km N of Palu, Indonesia)",
+      "summary": "USGS 관측 기준 M5.5 규모의 지진이 발생했습니다 (199 km N of Palu, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-25",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+      "lat": 0.8933,
+      "lng": 119.93,
+      "magnitude": 5.5
+    },
+    {
+      "id": "usgs-us7000u8hq",
+      "country": "키르기스스탄",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (74 km E of Kyzyl-Eshme, Kyrgyzstan)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (74 km E of Kyzyl-Eshme, Kyrgyzstan).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-25",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+      "lat": 39.5516,
+      "lng": 73.1362,
+      "magnitude": 4.5
+    },
     {
       "id": "usgs-us7000u8bk",
       "country": "필리핀",
@@ -240,54 +272,6 @@
       "lat": 13.8943,
       "lng": -91.8242,
       "magnitude": 5.3
-    },
-    {
-      "id": "usgs-us7000u75j",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (117 km SSW of Labuan, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (117 km SSW of Labuan, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-18",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
-      "lat": -7.3562,
-      "lng": 105.42,
-      "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us7000u74t",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (123 km WSW of Gorontalo, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (123 km WSW of Gorontalo, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-18",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
-      "lat": 0.256,
-      "lng": 121.9855,
-      "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us7000u6yx",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.9 지진 발생 (76 km SSW of Ende, Indonesia)",
-      "summary": "USGS 관측 기준 M5.9 규모의 지진이 발생했습니다 (76 km SSW of Ende, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-18",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
-      "lat": -9.4871,
-      "lng": 121.3981,
-      "magnitude": 5.9
     }
   ]
 }
