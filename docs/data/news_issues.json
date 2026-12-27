@@ -1,33 +1,4 @@
 {
-  "updated": "2026-12-27 11:16",
-  "issues": [
-    {
-      "id": "news-001",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "Indonesia’s Aceh marks 22 years since the massive tsunami",
-      "title_en": "Indonesia’s Aceh marks 22 years since the massive tsunami",
-      "summary": "People gathered at mosques and visited mass graves in Aceh on Indonesia's Sumatra island on Dec 26, to mark 22 years since a massive tsunami triggered by a 9.1-magnitude earthquake left over 230,000 people dead or missing.",
-      "volunteer_impact": "기상 및 재난 상황에 따라 현장 활동과 이동 일정이 변경될 수 있습니다.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-26",
-      "source": "The Star",
-      "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/indonesias-aceh-marks-22-years-since-the-massive-tsunami"
-    },
-    {
-      "id": "news-002",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "Earthquake of Magnitude 5.5 Strikes Indonesia’s Sulawesi Island",
-      "title_en": "Earthquake of Magnitude 5.5 Strikes Indonesia’s Sulawesi Island",
-      "summary": "In an X post, the NCS placed the tremor at a depth of 35 kilometres. The epicentre was recorded at 0.855° N latitude and 119.862° E longitude.",
-      "volunteer_impact": "기상 및 재난 상황에 따라 현장 활동과 이동 일정이 변경될 수 있습니다.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-26",
-      "source": "Republic World",
-      "source_url": "https://www.republicworld.com/world-news/earthquake-of-magnitude-55-strikes-indonesias-sulawesi-island-2026-12-26-144111"
-    }
-  ]
+  "updated": "2026-12-28 08:11",
+  "issues": []
 }

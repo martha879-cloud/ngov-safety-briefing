@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-27 11:16",
+  "updated": "2026-12-28 08:11",
   "issues": [
+    {
+      "id": "usgs-us7000u8ry",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (235 km WSW of Tual, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (235 km WSW of Tual, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-27",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry",
+      "lat": -6.1334,
+      "lng": 130.6849,
+      "magnitude": 4.5
+    },
+    {
+      "id": "usgs-us7000u8rs",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.4 지진 발생 (124 km WNW of Ambon, Indonesia)",
+      "summary": "USGS 관측 기준 M5.4 규모의 지진이 발생했습니다 (124 km WNW of Ambon, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-27",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
+      "lat": -3.1129,
+      "lng": 127.2231,
+      "magnitude": 5.4
+    },
+    {
+      "id": "usgs-us7000u8ra",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.1 지진 발생 (115 km E of Sarangani, Philippines)",
+      "summary": "USGS 관측 기준 M5.1 규모의 지진이 발생했습니다 (115 km E of Sarangani, Philippines).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-27",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+      "lat": 5.326,
+      "lng": 126.5033,
+      "magnitude": 5.1
+    },
     {
       "id": "usgs-us7000u8pf",
       "country": "인도네시아",
@@ -208,38 +256,6 @@
       "lat": -11.1023,
       "lng": 34.3729,
       "magnitude": 4.9
-    },
-    {
-      "id": "usgs-us7000u7e5",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.9 지진 발생 (146 km WSW of Ternate, Indonesia)",
-      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (146 km WSW of Ternate, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-20",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
-      "lat": 0.5122,
-      "lng": 126.098,
-      "magnitude": 4.9
-    },
-    {
-      "id": "usgs-us7000u7df",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (264 km W of Tual, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (264 km W of Tual, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-20",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
-      "lat": -5.3676,
-      "lng": 130.3766,
-      "magnitude": 4.6
     }
   ]
 }
