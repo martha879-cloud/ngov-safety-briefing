@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-27 08:11",
-  "issues": []
+  "updated": "2026-12-27 11:16",
+  "issues": [
+    {
+      "id": "newsdata-001",
+      "country": "이집트",
+      "category": "conflict",
+      "severity": "high",
+      "title": "Video: Egyptian sailors return home following drone attack on oil tanker",
+      "title_en": "Video: Egyptian sailors return home following drone attack on oil tanker",
+      "summary": "The Egyptian Foreign Ministry announced that several Egyptian sailors have safely returned home following a drone attack on the oil tanker aboard which they were serving in the waters of the Arabian Gulf. The ministry released a video documenting the efforts taken to ensure their safe return and their evacuation from the vessel. The release … The post Video: Egyptian sailors return home following drone attack on oil tanker appeared first on Egypt Independent.",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 협력기관 및 담당자와 즉시 상황을 공유하고 활동 지속 여부를 검토하세요.",
+      "published_at": "2026-12-26",
+      "source": "Egyptindependent",
+      "source_url": "https://www.egyptindependent.com/video-egyptian-sailors-return-home-following-drone-attack-on-oil-tanker/"
+    }
+  ]
 }

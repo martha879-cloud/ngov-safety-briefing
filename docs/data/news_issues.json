@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-27 08:11",
+  "updated": "2026-12-27 11:16",
   "issues": [
     {
       "id": "news-001",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "Indonesia’s Aceh marks 22 years since the massive tsunami",
+      "title_en": "Indonesia’s Aceh marks 22 years since the massive tsunami",
+      "summary": "People gathered at mosques and visited mass graves in Aceh on Indonesia's Sumatra island on Dec 26, to mark 22 years since a massive tsunami triggered by a 9.1-magnitude earthquake left over 230,000 people dead or missing.",
+      "volunteer_impact": "기상 및 재난 상황에 따라 현장 활동과 이동 일정이 변경될 수 있습니다.",
+      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+      "published_at": "2026-12-26",
+      "source": "The Star",
+      "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/indonesias-aceh-marks-22-years-since-the-massive-tsunami"
+    },
+    {
+      "id": "news-002",
       "country": "인도네시아",
       "category": "natural_disaster",
       "severity": "medium",
@@ -14,62 +28,6 @@
       "published_at": "2026-12-26",
       "source": "Republic World",
       "source_url": "https://www.republicworld.com/world-news/earthquake-of-magnitude-55-strikes-indonesias-sulawesi-island-2026-12-26-144111"
-    },
-    {
-      "id": "news-002",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "5.5 magnitude earthquake jolts Indonesia's Sulawesi island",
-      "title_en": "5.5 magnitude earthquake jolts Indonesia's Sulawesi island",
-      "summary": "A magnitude 5.5 earthquake struck Minahasa on Indonesia's Sulawesi island early Saturday. The EMSC reported no casualties or damage in its initial alert.",
-      "volunteer_impact": "기상 및 재난 상황에 따라 현장 활동과 이동 일정이 변경될 수 있습니다.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-26",
-      "source": "India Today",
-      "source_url": "https://www.indiatoday.in/world/story/55-magnitude-earthquake-jolts-indonesias-sulawesi-island-3068946-2026-12-26"
-    },
-    {
-      "id": "news-003",
-      "country": "케냐",
-      "category": "health",
-      "severity": "medium",
-      "title": "Kenya declares Ebola outbreak over after 42 days without cases",
-      "title_en": "Kenya declares Ebola outbreak over after 42 days without cases",
-      "summary": "Kenya declares its Ebola outbreak over after 42 days without new cases. Here’s how officials stopped the spread and why the region remains at risk.",
-      "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-24",
-      "source": "AL.com",
-      "source_url": "https://www.al.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html"
-    },
-    {
-      "id": "news-004",
-      "country": "케냐",
-      "category": "health",
-      "severity": "medium",
-      "title": "Kenya declares Ebola outbreak over after 42 days without cases",
-      "title_en": "Kenya declares Ebola outbreak over after 42 days without cases",
-      "summary": "Kenya declares its Ebola outbreak over after 42 days without new cases. Here’s how officials stopped the spread and why the region remains at risk.",
-      "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-24",
-      "source": "M Live Michigan ",
-      "source_url": "https://www.mlive.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html"
-    },
-    {
-      "id": "news-005",
-      "country": "케냐",
-      "category": "health",
-      "severity": "medium",
-      "title": "Kenya declares Ebola outbreak over after 42 days without cases",
-      "title_en": "Kenya declares Ebola outbreak over after 42 days without cases",
-      "summary": "Kenya declares its Ebola outbreak over after 42 days without new cases. Here’s how officials stopped the spread and why the region remains at risk.",
-      "volunteer_impact": "봉사단 건강관리 및 예방조치 확인이 필요할 수 있습니다.",
-      "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
-      "published_at": "2026-12-24",
-      "source": "MassLive",
-      "source_url": "https://www.masslive.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html"
     }
   ]
 }

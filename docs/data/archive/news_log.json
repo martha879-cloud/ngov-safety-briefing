@@ -6926,5 +6926,37 @@
     "source_url": "https://www.indiatoday.in/world/story/55-magnitude-earthquake-jolts-indonesias-sulawesi-island-3068946-2026-12-26",
     "feed": "GNews",
     "first_seen_date": "2026-12-27"
+  },
+  {
+    "id": "news-001",
+    "country": "인도네시아",
+    "category": "natural_disaster",
+    "severity": "medium",
+    "title": "Indonesia’s Aceh marks 22 years since the massive tsunami",
+    "title_en": "Indonesia’s Aceh marks 22 years since the massive tsunami",
+    "summary": "People gathered at mosques and visited mass graves in Aceh on Indonesia's Sumatra island on Dec 26, to mark 22 years since a massive tsunami triggered by a 9.1-magnitude earthquake left over 230,000 people dead or missing.",
+    "volunteer_impact": "기상 및 재난 상황에 따라 현장 활동과 이동 일정이 변경될 수 있습니다.",
+    "recommended_action": "현지 협력기관과 상황을 공유하고 활동 전 안전 상황을 확인하세요.",
+    "published_at": "2026-12-26",
+    "source": "The Star",
+    "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/indonesias-aceh-marks-22-years-since-the-massive-tsunami",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-27"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "이집트",
+    "category": "conflict",
+    "severity": "high",
+    "title": "Video: Egyptian sailors return home following drone attack on oil tanker",
+    "title_en": "Video: Egyptian sailors return home following drone attack on oil tanker",
+    "summary": "The Egyptian Foreign Ministry announced that several Egyptian sailors have safely returned home following a drone attack on the oil tanker aboard which they were serving in the waters of the Arabian Gulf. The ministry released a video documenting the efforts taken to ensure their safe return and their evacuation from the vessel. The release … The post Video: Egyptian sailors return home following drone attack on oil tanker appeared first on Egypt Independent.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 협력기관 및 담당자와 즉시 상황을 공유하고 활동 지속 여부를 검토하세요.",
+    "published_at": "2026-12-26",
+    "source": "Egyptindependent",
+    "source_url": "https://www.egyptindependent.com/video-egyptian-sailors-return-home-following-drone-attack-on-oil-tanker/",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-27"
   }
 ]
