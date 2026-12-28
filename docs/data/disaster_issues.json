@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28 11:42",
+  "updated": "2026-12-29 08:16",
   "issues": [
+    {
+      "id": "usgs-us7000u91t",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "medium",
+      "title": "M5.1 지진 발생 (61 km WSW of Ternate, Indonesia)",
+      "summary": "USGS 관측 기준 M5.1 규모의 지진이 발생했습니다 (61 km WSW of Ternate, Indonesia).",
+      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-28",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
+      "lat": 0.5208,
+      "lng": 126.9013,
+      "magnitude": 5.1
+    },
     {
       "id": "usgs-us7000u8y8",
       "country": "페루",
@@ -210,6 +226,22 @@
       "magnitude": 4.6
     },
     {
+      "id": "usgs-us7000u85g",
+      "country": "인도네시아",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.5 지진 발생 (251 km WNW of Tual, Indonesia)",
+      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (251 km WNW of Tual, Indonesia).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-23",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85g",
+      "lat": -5.0358,
+      "lng": 130.5594,
+      "magnitude": 4.5
+    },
+    {
       "id": "usgs-us7000u7v7",
       "country": "인도네시아",
       "category": "natural_disaster",
@@ -240,38 +272,6 @@
       "lat": -5.3599,
       "lng": 130.447,
       "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us7000u7nf",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.6 지진 발생 (136 km S of Dampit, Indonesia)",
-      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (136 km S of Dampit, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-21",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
-      "lat": -9.4352,
-      "lng": 112.8761,
-      "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us7000u7n8",
-      "country": "탄자니아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.9 지진 발생 (28 km W of Liuli, Tanzania)",
-      "summary": "USGS 관측 기준 M4.9 규모의 지진이 발생했습니다 (28 km W of Liuli, Tanzania).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-21",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
-      "lat": -11.1023,
-      "lng": 34.3729,
-      "magnitude": 4.9
     }
   ]
 }
