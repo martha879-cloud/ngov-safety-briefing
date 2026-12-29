@@ -6974,5 +6974,37 @@
     "source_url": "https://www.tbsnews.net/bangladesh/transport/bus-train-services-suspended-parts-southwestern-bangladesh-amid-security",
     "feed": "NewsData.io",
     "first_seen_date": "2026-12-28"
+  },
+  {
+    "id": "news-001",
+    "country": "도미니카공화국",
+    "category": "conflict",
+    "severity": "high",
+    "title": "Dominican Republic seizes diesel bound for Cuba amid rising fears of US attack",
+    "title_en": "Dominican Republic seizes diesel bound for Cuba amid rising fears of US attack",
+    "summary": "AUTHORITIES in the Dominican Republic seized 265,000 litres (70,000 gallons) of diesel from a ship bound for Cuba at the weekend as the US intensified pressure on the socialist island in what could be the build-up to a military attack.In a statement, the Dominican Republic’s Ministry of Industry said the fuel was stored in 10 containers aboard the MV Grace, a vessel that docked last week at the port of Haina. The ministry said the ship, which flies the flag of the Comoros Islands, was being investigated under anti-smuggling laws.",
+    "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+    "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+    "published_at": "2026-12-27",
+    "source": "The Morning Star",
+    "source_url": "https://morningstaronline.co.uk/article/dominican-republic-seizes-diesel-bound-cuba-amid-rising-fears-us-attack",
+    "feed": "GNews",
+    "first_seen_date": "2026-12-29"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "르완다",
+    "category": "transport",
+    "severity": "low",
+    "title": "A faster commute, EVs and fuel costs: A look back at Rwanda’s transport in 2026",
+    "title_en": "A faster commute, EVs and fuel costs: A look back at Rwanda’s transport in 2026",
+    "summary": "Getting around Rwanda in 2026 came with new costs, new options and a changing transport landscape as long-awaited reforms to public transport became a reality. Commuters faced high...",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-28",
+    "source": "The New Times",
+    "source_url": "https://www.newtimes.co.rw/article/41537/news/infrastructure/a-faster-commute-evs-and-fuel-costs-a-look-back-at-rwandas-transport-in-2026",
+    "feed": "NewsData.io",
+    "first_seen_date": "2026-12-29"
   }
 ]
