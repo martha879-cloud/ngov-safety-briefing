@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 13:32",
+  "updated": "2026-12-30 08:16",
   "issues": [
     {
       "id": "usgs-us7000u91t",
@@ -240,22 +240,6 @@
       "lat": -5.0358,
       "lng": 130.5594,
       "magnitude": 4.5
-    },
-    {
-      "id": "usgs-us7000u7v7",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "medium",
-      "title": "M5.0 지진 발생 (111 km SW of Bandar Lampung, Indonesia)",
-      "summary": "USGS 관측 기준 M5.0 규모의 지진이 발생했습니다 (111 km SW of Bandar Lampung, Indonesia).",
-      "volunteer_impact": "체감 진동이 있을 수 있어 현지 상황을 확인하는 것이 좋습니다.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-22",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
-      "lat": -6.0516,
-      "lng": 104.4741,
-      "magnitude": 5
     }
   ]
 }
