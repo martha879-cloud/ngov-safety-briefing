@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30 12:13",
+  "updated": "2026-12-31 08:36",
   "issues": [
+    {
+      "id": "usgs-us7000u9d9",
+      "country": "필리핀",
+      "category": "natural_disaster",
+      "severity": "low",
+      "title": "M4.6 지진 발생 (11 km N of Cortes, Philippines)",
+      "summary": "USGS 관측 기준 M4.6 규모의 지진이 발생했습니다 (11 km N of Cortes, Philippines).",
+      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
+      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
+      "published_at": "2026-12-30",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
+      "lat": 9.3879,
+      "lng": 126.1867,
+      "magnitude": 4.6
+    },
     {
       "id": "usgs-us7000u91t",
       "country": "인도네시아",
@@ -224,22 +240,6 @@
       "lat": -5.4834,
       "lng": 129.7653,
       "magnitude": 4.6
-    },
-    {
-      "id": "usgs-us7000u85g",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (251 km WNW of Tual, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (251 km WNW of Tual, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-23",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85g",
-      "lat": -5.0358,
-      "lng": 130.5594,
-      "magnitude": 4.5
     }
   ]
 }
