@@ -7038,5 +7038,37 @@
     "source_url": "https://www.watchdoguganda.com/news/20261231/203452/minister-babalanda-urges-heightened-security-as-uganda-ushers-in-2027-calls-for-national-support-for-afcon.html",
     "feed": "NewsData.io",
     "first_seen_date": "2027-01-01"
+  },
+  {
+    "id": "news-002",
+    "country": "르완다",
+    "category": "conflict",
+    "severity": "low",
+    "title": "Rwanda deepens role in Congo conflict despite peace push: UN",
+    "title_en": "Rwanda deepens role in Congo conflict despite peace push: UN",
+    "summary": "WASHINGTON - Rwanda has expanded its military presence in Congo, backing rebels there with more troops as well as drones, according to a report by UN experts, casting",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2026-12-31",
+    "source": "The Nation",
+    "source_url": "https://www.nation.com.pk/01-Jan-2027/rwanda-deepens-role-congo-conflict-despite-peace-push-un",
+    "feed": "GNews",
+    "first_seen_date": "2027-01-02"
+  },
+  {
+    "id": "newsdata-001",
+    "country": "방글라데시",
+    "category": "natural_disaster",
+    "severity": "medium",
+    "title": "Mild earthquake shakes Bangladesh on first day of New Year",
+    "title_en": "Mild earthquake shakes Bangladesh on first day of New Year",
+    "summary": "Mild earthquake jolts Bangladesh on first day of New Year, epicentre in Pirgachha",
+    "volunteer_impact": "현지 상황을 모니터링하고 활동 전 최신 정보를 확인하세요.",
+    "recommended_action": "관련 정보를 확인하고 현지 상황을 계속 모니터링하세요.",
+    "published_at": "2027-01-01",
+    "source": "Bdnews24.com",
+    "source_url": "https://bdnews24.com/bangladesh/xqojnt3ptl",
+    "feed": "NewsData.io",
+    "first_seen_date": "2027-01-02"
   }
 ]
