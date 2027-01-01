@@ -1,4 +1,19 @@
 {
-  "updated": "2027-01-01 08:11",
-  "issues": []
+  "updated": "2027-01-01 12:28",
+  "issues": [
+    {
+      "id": "news-001",
+      "country": "필리핀",
+      "category": "conflict",
+      "severity": "high",
+      "title": "Philippines urges 'maximum restraint' after US attack on Cuba",
+      "title_en": "Philippines urges 'maximum restraint' after US attack on Cuba",
+      "summary": "'The Philippines calls on all parties concerned to exercise maximum restraint, refrain from actions that could further escalate tensions, and resolve their differences through dialogue and diplomacy,' the DFA says in a statement",
+      "volunteer_impact": "현지 활동과 이동에 영향을 줄 수 있어 현지 상황 확인이 우선 필요합니다.",
+      "recommended_action": "현지 담당자에게 최신 상황을 확인하고 불필요한 이동을 줄이세요.",
+      "published_at": "2026-12-29",
+      "source": "Rappler",
+      "source_url": "https://www.rappler.com/philippines/statement-united-states-attack-cuba/"
+    }
+  ]
 }
