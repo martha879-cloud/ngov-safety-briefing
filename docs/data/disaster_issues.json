@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 08:16",
+  "updated": "2027-01-02 12:07",
   "issues": [
     {
       "id": "usgs-us7000u9qv",
@@ -160,22 +160,6 @@
       "lat": -6.9537,
       "lng": 123.4662,
       "magnitude": 5.5
-    },
-    {
-      "id": "usgs-us7000u8kr",
-      "country": "인도네시아",
-      "category": "natural_disaster",
-      "severity": "low",
-      "title": "M4.5 지진 발생 (105 km WSW of Tuapejat, Indonesia)",
-      "summary": "USGS 관측 기준 M4.5 규모의 지진이 발생했습니다 (105 km WSW of Tuapejat, Indonesia).",
-      "volunteer_impact": "경미한 규모이나 현지 소식을 계속 확인하세요.",
-      "recommended_action": "USGS 및 현지 뉴스를 통해 여진 여부와 피해 상황을 계속 확인하세요.",
-      "published_at": "2026-12-26",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8kr",
-      "lat": -2.2964,
-      "lng": 98.6835,
-      "magnitude": 4.5
     }
   ]
 }

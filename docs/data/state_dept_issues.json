@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02 08:16",
+  "updated": "2027-01-02 12:08",
   "issues": [
+    {
+      "id": "statedept-jordan-2027-01-01-4",
+      "country": "요르단",
+      "category": "conflict",
+      "severity": "critical",
+      "title": "Jordan - Level 4: Do Not Travel",
+      "summary": "Do not travel to Jordan due to terrorism and armed conflict . Some areas have increased risk. Read the entire Travel Advisory. There is an increased risk of drone and missile targeting of American interests by Iran and the Iranian-supported Houthis. Civilian infrastructure and transportation hubs co",
+      "summary_en": "Do not travel to Jordan due to terrorism and armed conflict . Some areas have increased risk. Read the entire Travel Advisory. There is an increased risk of drone and missile targeting of American interests by Iran and the Iranian-supported Houthis. Civilian infrastructure and transportation hubs co",
+      "volunteer_impact": "미국 국무부가 여행금지(4단계)로 지정한 국가입니다. 활동 지속 여부를 즉시 재검토해야 합니다.",
+      "recommended_action": "현지 협력기관 및 담당자와 상황을 공유하고, 미국 국무부 권고 사항을 함께 검토하세요.",
+      "published_at": "2027-01-01",
+      "source": "US State Dept",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
+    },
     {
       "id": "statedept-guatemala-2026-12-01-3",
       "country": "과테말라",
@@ -28,20 +42,6 @@
       "published_at": "2026-11-24",
       "source": "US State Dept",
       "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html"
-    },
-    {
-      "id": "statedept-jordan-2026-10-23-3",
-      "country": "요르단",
-      "category": "conflict",
-      "severity": "high",
-      "title": "Jordan - Level 3: Reconsider Travel",
-      "summary": "Reconsider travel to Jordan due to terrorism and armed conflict . Some areas have increased risk. Read the entire Travel Advisory. U.S. government employee travel restrictions Due to safety risks, U.S. government employees need special authorization to travel to Jordan. Additional staffing posture a",
-      "summary_en": "Reconsider travel to Jordan due to terrorism and armed conflict . Some areas have increased risk. Read the entire Travel Advisory. U.S. government employee travel restrictions Due to safety risks, U.S. government employees need special authorization to travel to Jordan. Additional staffing posture a",
-      "volunteer_impact": "미국 국무부가 철수권고(3단계)로 지정한 국가입니다. 활동 지역의 안전 여부를 확인하세요.",
-      "recommended_action": "현지 협력기관 및 담당자와 상황을 공유하고, 미국 국무부 권고 사항을 함께 검토하세요.",
-      "published_at": "2026-10-23",
-      "source": "US State Dept",
-      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
     },
     {
       "id": "statedept-kenya-2026-10-19-3",

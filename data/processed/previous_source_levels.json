@@ -45,8 +45,8 @@
   },
   "요르단": {
     "state_dept": {
-      "severity": "high",
-      "title": "Jordan - Level 3: Reconsider Travel"
+      "severity": "critical",
+      "title": "Jordan - Level 4: Do Not Travel"
     }
   },
   "과테말라": {
